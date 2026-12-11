@@ -1,5 +1,5 @@
 window.NASDAQ_ETF_FUNDS = {
-  "generatedAt": "2026-12-11T05:07:24.992532+08:00",
+  "generatedAt": "2026-12-11T08:21:34.470549+08:00",
   "latestDate": "2026-12-10",
   "groups": {
     "nasdaq100": {
@@ -14,9 +14,9 @@ window.NASDAQ_ETF_FUNDS = {
         "NDX"
       ],
       "default_holding": "159660",
-      "fallbackFuturePrice": 26004.062,
-      "fallbackFutureChangePct": -3.2739912774207847,
-      "fallbackFutureTime": "2026-12-11 04:58:51",
+      "fallbackFuturePrice": 25841.7,
+      "fallbackFutureChangePct": -0.6661541418412464,
+      "fallbackFutureTime": "2026-12-11 08:14:04",
       "fallbackFutureSource": "新浪期货"
     },
     "sp500": {
@@ -32,9 +32,9 @@ window.NASDAQ_ETF_FUNDS = {
         "SPTR500N"
       ],
       "default_holding": "513500",
-      "fallbackFuturePrice": 7051.387,
-      "fallbackFutureChangePct": -2.930281859792827,
-      "fallbackFutureTime": "2026-12-11 04:58:52",
+      "fallbackFuturePrice": 7036.953,
+      "fallbackFutureChangePct": -0.22752020416842988,
+      "fallbackFutureTime": "2026-12-11 08:14:06",
       "fallbackFutureSource": "新浪期货"
     },
     "usa50": {
@@ -47,9 +47,9 @@ window.NASDAQ_ETF_FUNDS = {
       "sina_future_symbol": "hf_ES",
       "etfcom_index_codes": [],
       "default_holding": "513850",
-      "fallbackFuturePrice": 7051.375,
-      "fallbackFutureChangePct": -2.9304470523453863,
-      "fallbackFutureTime": "2026-12-11 04:58:53",
+      "fallbackFuturePrice": 7037.25,
+      "fallbackFutureChangePct": -0.22330923011484316,
+      "fallbackFutureTime": "2026-12-11 08:14:07",
       "fallbackFutureSource": "新浪期货"
     }
   },
@@ -68,42 +68,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.05037783375314575,
       "nav": 1.6854,
       "navDate": "2026-12-09",
-      "navForPremium": 1.6854,
-      "navForReturn": 1.6854,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.6306216701240344,
+      "navForReturn": 1.6314766649324173,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 17.83552865788536,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 18.52161452113685,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 18.889344812714338,
-      "prevChinaCloseRealPremium": 19.641448840272034,
+      "chinaCloseRealPremium": 18.893805114526874,
+      "prevChinaCloseRealPremium": 19.628999275541382,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 18.988
+          "value": 18.994
         },
         {
           "date": "2026-12-03",
-          "value": 18.986
+          "value": 18.985
         },
         {
           "date": "2026-12-04",
-          "value": 18.899
+          "value": 19.005
         },
         {
           "date": "2026-12-07",
-          "value": 18.94
+          "value": 18.864
         },
         {
           "date": "2026-12-08",
@@ -111,11 +111,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 19.641
+          "value": 19.629
         },
         {
           "date": "2026-12-10",
-          "value": 18.889
+          "value": 18.894
         }
       ],
       "sessionAnchorNav": 1.6855097360703728,
@@ -124,7 +124,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF嘉实",
       "etfComPremiumRate": 17.84,
@@ -138,27 +138,27 @@ window.NASDAQ_ETF_FUNDS = {
       "margin5dNetBuyWan": 642.6788,
       "margin10dNetBuyWan": 3132.1629,
       "marginDataDate": "2026-12-09",
-      "avg10Premium": 19.4065,
-      "avg20Premium": 19.42615,
-      "avg30Premium": 19.60826666666667,
+      "avg10Premium": 19.3985,
+      "avg20Premium": 19.42025,
+      "avg30Premium": 19.603900000000003,
       "avg7AmountWan": 9494.125942857141,
       "amountWan": 9718.2698,
       "operatingFee": 0.6,
       "return2025": 17.76750330250989,
       "return2026": 10.517529215358934,
       "navReturn2025": 17.138431206872283,
-      "navReturn2026": 1.310411156528013,
-      "navReturn2026Fitted": 0.4124118606508409,
-      "fxStrippedReturn2026Fitted": 5.0989159925470595,
-      "trackingDiff2026Fitted": 1.7904805733791163,
-      "latestFittedNav": 1.6704608837137875,
+      "navReturn2026": -1.9309530576810952,
+      "navReturn2026Fitted": 0.4086448884171645,
+      "fxStrippedReturn2026Fitted": 5.058780225761428,
+      "trackingDiff2026Fitted": 1.7307449643891637,
+      "latestFittedNav": 1.670398216363708,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 22.36011745323254,
-      "fxStrippedReturn2026": 6.057890087145079,
+      "fxStrippedReturn2026": 2.6108305824918743,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 1.5875660619217191,
-      "trackingDiff2026": -0.7149619979501365,
+      "trackingDiff2026": -0.7172046788803899,
       "maxDrawdown2026": -13.360142984807865,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -167,11 +167,11 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.238,
       "historyHighNav": 1.9591,
       "subscriptionLimitShares": 10000000.0,
-      "subscriptionLimitNav": 1.6748,
-      "subscriptionLimitDate": "2026-12-10",
+      "subscriptionLimitNav": 1.6854,
+      "subscriptionLimitDate": "2026-12-11",
       "subscriptionLimitNote": "净申购上限",
-      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15950120261210.txt",
-      "subscriptionLimitAmount": 16748000.0,
+      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15950120261211.txt",
+      "subscriptionLimitAmount": 16854000.0,
       "exchangeShares": 7314986575.0,
       "scaleDate": "2026-12-11"
     },
@@ -189,42 +189,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.599700149925031,
       "nav": 1.9507,
       "navDate": "2026-12-09",
-      "navForPremium": 1.9507,
-      "navForReturn": 1.9507,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.8801716284728232,
+      "navForReturn": 1.8811574714863595,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.612900936299679,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 37.59163377249193,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 37.33463736037474,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 38.81057631693319,
-      "prevChinaCloseRealPremium": 38.6043392661944,
+      "chinaCloseRealPremium": 38.81578399190288,
+      "prevChinaCloseRealPremium": 38.589916474508314,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 38.172
+          "value": 38.178
         },
         {
           "date": "2026-12-03",
-          "value": 37.883
+          "value": 37.882
         },
         {
           "date": "2026-12-04",
-          "value": 36.097
+          "value": 36.219
         },
         {
           "date": "2026-12-07",
-          "value": 38.146
+          "value": 38.058
         },
         {
           "date": "2026-12-08",
@@ -232,11 +232,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 38.604
+          "value": 38.59
         },
         {
           "date": "2026-12-10",
-          "value": 38.811
+          "value": 38.816
         }
       ],
       "sessionAnchorNav": 1.9509893972356929,
@@ -254,27 +254,27 @@ window.NASDAQ_ETF_FUNDS = {
       "etfComDealBalance": null,
       "etfComUnitNav": null,
       "etfComNavDate": null,
-      "avg10Premium": 38.79559999999999,
-      "avg20Premium": 39.4655,
-      "avg30Premium": 39.28816666666667,
+      "avg10Premium": 38.786,
+      "avg20Premium": 39.45835,
+      "avg30Premium": 39.28293333333333,
       "avg7AmountWan": 70179.8474,
       "amountWan": 55920.8784,
       "operatingFee": 1.0,
       "return2025": 40.3186274509804,
       "return2026": 14.84809584937954,
       "navReturn2025": 27.553363955687658,
-      "navReturn2026": 3.304559656834183,
-      "navReturn2026Fitted": 2.3974074344200957,
-      "fxStrippedReturn2026Fitted": 7.176556387667432,
-      "trackingDiff2026Fitted": 3.868120968499489,
-      "latestFittedNav": 1.933570244584155,
+      "navReturn2026": -0.3782517880443037,
+      "navReturn2026Fitted": 2.393565995065572,
+      "fxStrippedReturn2026Fitted": 7.135627199850081,
+      "trackingDiff2026Fitted": 3.8075919384778167,
+      "latestFittedNav": 1.9334977066848231,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 33.23931722808664,
-      "fxStrippedReturn2026": 8.145485824330967,
+      "fxStrippedReturn2026": 4.2354407106766745,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 12.466765836775817,
-      "trackingDiff2026": 1.3726337392357513,
+      "trackingDiff2026": 0.9074054493044104,
       "maxDrawdown2026": -21.07623318385651,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -283,11 +283,11 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 3.345,
       "historyHighNav": 2.3992,
       "subscriptionLimitShares": 8000000.0,
-      "subscriptionLimitNav": 1.9427,
-      "subscriptionLimitDate": "2026-12-10",
+      "subscriptionLimitNav": 1.9507,
+      "subscriptionLimitDate": "2026-12-11",
       "subscriptionLimitNote": "净申购上限",
-      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15950920261210.txt",
-      "subscriptionLimitAmount": 15541600.0,
+      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15950920261211.txt",
+      "subscriptionLimitAmount": 15605600.0,
       "exchangeShares": 6918564118.0,
       "scaleDate": "2026-12-11"
     },
@@ -305,30 +305,30 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.059171597633134176,
       "nav": 1.4923,
       "navDate": "2026-12-09",
-      "navForPremium": 1.4923,
-      "navForReturn": 1.4923,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.44378192164804,
+      "navForReturn": 1.4445389495166514,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 13.315017087716964,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 13.958192852326356,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 14.32306459546866,
-      "prevChinaCloseRealPremium": 15.026156313822892,
+      "chinaCloseRealPremium": 14.32735358682471,
+      "prevChinaCloseRealPremium": 15.014187003917101,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 14.629
+          "value": 14.635
         },
         {
           "date": "2026-12-03",
@@ -336,11 +336,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-04",
-          "value": 14.577
+          "value": 14.68
         },
         {
           "date": "2026-12-07",
-          "value": 14.116
+          "value": 14.043
         },
         {
           "date": "2026-12-08",
@@ -348,11 +348,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 15.026
+          "value": 15.014
         },
         {
           "date": "2026-12-10",
-          "value": 14.323
+          "value": 14.327
         }
       ],
       "sessionAnchorNav": 1.4924668886705708,
@@ -361,7 +361,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克100ETF大成",
       "etfComPremiumRate": 13.34,
@@ -375,27 +375,27 @@ window.NASDAQ_ETF_FUNDS = {
       "margin5dNetBuyWan": 1642.4184,
       "margin10dNetBuyWan": 6533.8506,
       "marginDataDate": "2026-12-09",
-      "avg10Premium": 14.678400000000002,
-      "avg20Premium": 14.32705,
-      "avg30Premium": 13.677999999999999,
+      "avg10Premium": 14.671000000000001,
+      "avg20Premium": 14.32135,
+      "avg30Premium": 13.673800000000002,
       "avg7AmountWan": 30857.195928571426,
       "amountWan": 41036.3027,
       "operatingFee": 1.0,
       "return2025": 13.34792122538293,
       "return2026": 7.0930968967701125,
       "navReturn2025": 16.49945132465902,
-      "navReturn2026": 0.4036870080064592,
-      "navReturn2026Fitted": -0.48162591476761385,
-      "fxStrippedReturn2026Fitted": 4.163151187063985,
-      "trackingDiff2026Fitted": 0.8547157678960415,
-      "latestFittedNav": 1.479141594028809,
+      "navReturn2026": -2.8097322534716307,
+      "navReturn2026Fitted": -0.48535934716877893,
+      "fxStrippedReturn2026Fitted": 4.123372775419898,
+      "trackingDiff2026Fitted": 0.7953375140476338,
+      "latestFittedNav": 1.4790861040230305,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 21.69265372990685,
-      "fxStrippedReturn2026": 5.10867619110551,
+      "fxStrippedReturn2026": 1.6913532755316263,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 0.9201023385960294,
-      "trackingDiff2026": -1.6641758939897056,
+      "trackingDiff2026": -1.6366819858406378,
       "maxDrawdown2026": -15.958549222797924,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -404,11 +404,11 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 1.93,
       "historyHighNav": 1.7436,
       "subscriptionLimitShares": 15000000.0,
-      "subscriptionLimitNav": 1.483,
-      "subscriptionLimitDate": "2026-12-10",
+      "subscriptionLimitNav": 1.4923,
+      "subscriptionLimitDate": "2026-12-11",
       "subscriptionLimitNote": "累计可申购上限",
-      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15951320261210.txt",
-      "subscriptionLimitAmount": 22245000.0,
+      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15951320261211.txt",
+      "subscriptionLimitAmount": 22384500.0,
       "exchangeShares": 5521549100.0,
       "scaleDate": "2026-12-11"
     },
@@ -426,12 +426,12 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.25690430314708745,
       "nav": 1.4363,
       "navDate": "2026-12-09",
-      "navForPremium": 1.3999349678774553,
-      "navForReturn": 1.4001866378092096,
+      "navForPremium": 1.395462739118654,
+      "navForReturn": 1.3961944314658723,
       "navForPremiumDate": "2026-12-10",
       "navForPremiumSource": "estimated",
-      "estimateNdxReturn": -2.5301191484946473,
-      "estimateFxReturn": 0.017977258767665205,
+      "estimateNdxReturn": -2.8414961869023148,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 8.682030216528581,
       "chinaCloseFutureChangePct": -0.4680455656124183,
       "chinaCloseFutureRawPct": -0.4680455656124183,
@@ -441,27 +441,27 @@ window.NASDAQ_ETF_FUNDS = {
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 8.335652657946003,
-      "prevChinaCloseFutureChangePct": -0.6162638573297574,
-      "prevChinaCloseFutureRawPct": -0.6162638573297574,
+      "prevChinaCloseFutureChangePct": -0.612821042484335,
+      "prevChinaCloseFutureRawPct": -0.612821042484335,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
       "chinaCloseRealPremium": 9.291116709241454,
-      "prevChinaCloseRealPremium": 8.952404439087335,
+      "prevChinaCloseRealPremium": 8.948630280696058,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 8.679
+          "value": 8.678
         },
         {
           "date": "2026-12-03",
-          "value": 9.289
+          "value": 9.288
         },
         {
           "date": "2026-12-04",
-          "value": 8.421
+          "value": 8.447
         },
         {
           "date": "2026-12-07",
-          "value": 7.985
+          "value": 7.959
         },
         {
           "date": "2026-12-08",
@@ -469,7 +469,7 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 8.952
+          "value": 8.949
         },
         {
           "date": "2026-12-10",
@@ -496,27 +496,27 @@ window.NASDAQ_ETF_FUNDS = {
       "margin5dNetBuyWan": 450.4755,
       "margin10dNetBuyWan": 402.4605,
       "marginDataDate": "2026-12-09",
-      "avg10Premium": 8.974599999999999,
-      "avg20Premium": 9.243300000000001,
-      "avg30Premium": 9.0925,
+      "avg10Premium": 8.9666,
+      "avg20Premium": 9.23835,
+      "avg30Premium": 9.089233333333334,
       "avg7AmountWan": 9196.769042857142,
       "amountWan": 6169.8109,
       "operatingFee": 0.65,
       "return2025": null,
       "return2026": 2.764976958525356,
       "navReturn2025": 17.002345708970303,
-      "navReturn2026": -3.2017533488275407,
+      "navReturn2026": -3.4777441088231997,
       "navReturn2026Fitted": -1.2585270099307655,
-      "fxStrippedReturn2026Fitted": 3.34999013035735,
-      "trackingDiff2026Fitted": -0.6115241703978036,
+      "fxStrippedReturn2026Fitted": 3.3143980935083306,
+      "trackingDiff2026Fitted": -0.655983256354209,
       "latestFittedNav": 1.4282954068013514,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 22.217965664657168,
-      "fxStrippedReturn2026": 1.3160684471530626,
-      "qqqReturn2025": 17.71907627696825,
-      "qqqReturn2026": 3.9615143007551534,
-      "trackingDiff2025": 4.49888938768892,
-      "trackingDiff2026": -2.645445853602091,
+      "fxStrippedReturn2026": 0.9924043874396382,
+      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2026": 3.9703813498625395,
+      "trackingDiff2025": 4.498914388217479,
+      "trackingDiff2026": -2.9779769624229013,
       "maxDrawdown2026": -14.154048716260693,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -525,11 +525,11 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 1.752,
       "historyHighNav": 1.6132,
       "subscriptionLimitShares": 500000.0,
-      "subscriptionLimitNav": 1.4372,
-      "subscriptionLimitDate": "2026-12-10",
+      "subscriptionLimitNav": 1.4363,
+      "subscriptionLimitDate": "2026-12-11",
       "subscriptionLimitNote": "净申购上限",
-      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15957720261210.txt",
-      "subscriptionLimitAmount": 718600.0,
+      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15957720261211.txt",
+      "subscriptionLimitAmount": 718150.0,
       "exchangeShares": 834665791.0,
       "scaleDate": "2026-12-11"
     },
@@ -547,12 +547,12 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.30379746835442756,
       "nav": 1.8057,
       "navDate": "2026-12-09",
-      "navForPremium": 1.8057,
-      "navForReturn": 1.8057,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.7530507210385176,
+      "navForReturn": 1.7539699098931618,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -2.913997878609542,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 9.708146425209051,
       "chinaCloseFutureChangePct": -0.4680455656124183,
       "chinaCloseFutureRawPct": -0.4680455656124183,
@@ -562,27 +562,27 @@ window.NASDAQ_ETF_FUNDS = {
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 9.418282548476451,
-      "prevChinaCloseFutureChangePct": -0.6162638573297574,
-      "prevChinaCloseFutureRawPct": -0.6162638573297574,
+      "prevChinaCloseFutureChangePct": -0.612821042484335,
+      "prevChinaCloseFutureRawPct": -0.612821042484335,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
       "chinaCloseRealPremium": 10.261163724200074,
-      "prevChinaCloseRealPremium": 9.933786268749124,
+      "prevChinaCloseRealPremium": 9.929978114867023,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 8.522
+          "value": 8.521
         },
         {
           "date": "2026-12-03",
-          "value": 9.682
+          "value": 9.681
         },
         {
           "date": "2026-12-04",
-          "value": 8.853
+          "value": 8.879
         },
         {
           "date": "2026-12-07",
-          "value": 8.872
+          "value": 8.846
         },
         {
           "date": "2026-12-08",
@@ -590,7 +590,7 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 9.934
+          "value": 9.93
         },
         {
           "date": "2026-12-10",
@@ -603,7 +603,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.01363771635922717,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:49",
+      "etfComServerTime": "2026-12-11 08:14:03",
       "etfComIndexCode": "SPX",
       "etfComName": "标普500ETF国泰",
       "etfComPremiumRate": 9.7,
@@ -617,27 +617,27 @@ window.NASDAQ_ETF_FUNDS = {
       "margin5dNetBuyWan": -103.0531,
       "margin10dNetBuyWan": -44.0616,
       "marginDataDate": "2026-12-09",
-      "avg10Premium": 9.239099999999999,
-      "avg20Premium": 9.097600000000002,
-      "avg30Premium": 8.845866666666668,
+      "avg10Premium": 9.230699999999999,
+      "avg20Premium": 9.0925,
+      "avg30Premium": 8.842466666666667,
       "avg7AmountWan": 2248.6975857142857,
       "amountWan": 1986.4522,
       "operatingFee": 0.65,
       "return2025": null,
       "return2026": 4.593453009503712,
       "navReturn2025": 13.74298827129017,
-      "navReturn2026": 1.1936785474109035,
+      "navReturn2026": -1.705340176352732,
       "navReturn2026Fitted": 0.6861394203504068,
-      "fxStrippedReturn2026Fitted": 5.385419117694901,
-      "trackingDiff2026Fitted": 1.4239048169397472,
+      "fxStrippedReturn2026Fitted": 5.349126112578473,
+      "trackingDiff2026Fitted": 1.3787447627159333,
       "latestFittedNav": 1.7966434718167328,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 18.813315672441732,
-      "fxStrippedReturn2026": 5.935687303778625,
-      "qqqReturn2025": 17.71907627696825,
-      "qqqReturn2026": 7.110922364339567,
-      "trackingDiff2025": 1.0942393954734841,
-      "trackingDiff2026": -1.1752350605609418,
+      "fxStrippedReturn2026": 2.8468920704436185,
+      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2026": 3.9703813498625395,
+      "trackingDiff2025": 1.0942643960020426,
+      "trackingDiff2026": -1.123489279418921,
       "maxDrawdown2026": -10.384818133895624,
       "subscribeStatus": "暂停申购",
       "redeemStatus": "场内卖出",
@@ -646,11 +646,11 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.117,
       "historyHighNav": 1.9635,
       "subscriptionLimitShares": 1000000.0,
-      "subscriptionLimitNav": 1.805,
-      "subscriptionLimitDate": "2026-12-10",
+      "subscriptionLimitNav": 1.8057,
+      "subscriptionLimitDate": "2026-12-11",
       "subscriptionLimitNote": "累计可申购上限",
-      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15961220261210.txt",
-      "subscriptionLimitAmount": 1805000.0,
+      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15961220261211.txt",
+      "subscriptionLimitAmount": 1805700.0,
       "exchangeShares": 510898651.0,
       "scaleDate": "2026-12-11"
     },
@@ -668,42 +668,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.0859106529209619,
       "nav": 2.0379,
       "navDate": "2026-12-09",
-      "navForPremium": 2.0379,
-      "navForReturn": 2.0379,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.9716540244373524,
+      "navForReturn": 1.9726878350297827,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 14.333382403454545,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 14.957286059947638,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 15.355543275740956,
-      "prevChinaCloseRealPremium": 16.03519348619922,
+      "chinaCloseRealPremium": 15.359871001994051,
+      "prevChinaCloseRealPremium": 16.023119178621492,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 15.658
+          "value": 15.663
         },
         {
           "date": "2026-12-03",
-          "value": 16.024
+          "value": 16.023
         },
         {
           "date": "2026-12-04",
-          "value": 15.569
+          "value": 15.673
         },
         {
           "date": "2026-12-07",
-          "value": 15.258
+          "value": 15.185
         },
         {
           "date": "2026-12-08",
@@ -711,11 +711,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 16.035
+          "value": 16.023
         },
         {
           "date": "2026-12-10",
-          "value": 15.356
+          "value": 15.36
         }
       ],
       "sessionAnchorNav": 2.0380386094183023,
@@ -724,7 +724,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克ETF华安",
       "etfComPremiumRate": 14.33,
@@ -738,27 +738,27 @@ window.NASDAQ_ETF_FUNDS = {
       "margin5dNetBuyWan": 2630.0106,
       "margin10dNetBuyWan": 2677.5376,
       "marginDataDate": "2026-12-09",
-      "avg10Premium": 15.8385,
-      "avg20Premium": 15.29615,
-      "avg30Premium": 14.483433333333334,
+      "avg10Premium": 15.830900000000003,
+      "avg20Premium": 15.2905,
+      "avg30Premium": 14.479233333333335,
       "avg7AmountWan": 26418.995942857142,
       "amountWan": 28768.4698,
       "operatingFee": 0.8,
       "return2025": 9.670674333507566,
       "return2026": 9.492481203007518,
       "navReturn2025": 16.278666743688987,
-      "navReturn2026": 1.2419891698544294,
-      "navReturn2026Fitted": 0.3448879381043213,
-      "fxStrippedReturn2026Fitted": 5.028240555798735,
-      "trackingDiff2026Fitted": 1.719805136630792,
-      "latestFittedNav": 2.019842249306102,
+      "navReturn2026": -1.9977229355764181,
+      "navReturn2026Fitted": 0.34112349903099304,
+      "fxStrippedReturn2026Fitted": 4.98813177894748,
+      "trackingDiff2026Fitted": 1.6600965175752158,
+      "latestFittedNav": 2.0197664749119952,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 21.462027222611013,
-      "fxStrippedReturn2026": 5.986261796830883,
+      "fxStrippedReturn2026": 2.540968451245096,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 0.6894758313001903,
-      "trackingDiff2026": -0.7865902882643327,
+      "trackingDiff2026": -0.7870668101271683,
       "maxDrawdown2026": -14.769699276741532,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -767,11 +767,11 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.627,
       "historyHighNav": 2.3681,
       "subscriptionLimitShares": 1000000.0,
-      "subscriptionLimitNav": 2.0251,
-      "subscriptionLimitDate": "2026-12-10",
+      "subscriptionLimitNav": 2.0379,
+      "subscriptionLimitDate": "2026-12-11",
       "subscriptionLimitNote": "累计可申购上限",
-      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15963220261210.txt",
-      "subscriptionLimitAmount": 2025100.0000000002,
+      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15963220261211.txt",
+      "subscriptionLimitAmount": 2037900.0,
       "exchangeShares": 5301720640.0,
       "scaleDate": "2026-12-11"
     },
@@ -789,12 +789,12 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 1.7763845350052154,
       "nav": 1.7652,
       "navDate": "2026-12-09",
-      "navForPremium": 1.7652,
-      "navForReturn": 1.7652,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.7137221999182084,
+      "navForReturn": 1.7146207673853198,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -2.913997878609542,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 10.355767051892116,
       "chinaCloseFutureChangePct": -0.4680455656124183,
       "chinaCloseFutureRawPct": -0.4680455656124183,
@@ -804,27 +804,27 @@ window.NASDAQ_ETF_FUNDS = {
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 8.503401360544217,
-      "prevChinaCloseFutureChangePct": -0.6162638573297574,
-      "prevChinaCloseFutureRawPct": -0.6162638573297574,
+      "prevChinaCloseFutureChangePct": -0.612821042484335,
+      "prevChinaCloseFutureRawPct": -0.612821042484335,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
       "chinaCloseRealPremium": 10.945081624542464,
-      "prevChinaCloseRealPremium": 9.13864286093149,
+      "prevChinaCloseRealPremium": 9.13486225116078,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 7.945
+          "value": 7.944
         },
         {
           "date": "2026-12-03",
-          "value": 9.123
+          "value": 9.122
         },
         {
           "date": "2026-12-04",
-          "value": 8.07
+          "value": 8.096
         },
         {
           "date": "2026-12-07",
-          "value": 8.127
+          "value": 8.101
         },
         {
           "date": "2026-12-08",
@@ -832,7 +832,7 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 9.139
+          "value": 9.135
         },
         {
           "date": "2026-12-10",
@@ -845,7 +845,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.01363771635922717,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:49",
+      "etfComServerTime": "2026-12-11 08:14:03",
       "etfComIndexCode": "SPX",
       "etfComName": "标普500ETF华夏",
       "etfComPremiumRate": 10.36,
@@ -859,27 +859,27 @@ window.NASDAQ_ETF_FUNDS = {
       "margin5dNetBuyWan": 177.5679,
       "margin10dNetBuyWan": -23.5245,
       "marginDataDate": "2026-12-09",
-      "avg10Premium": 8.572700000000001,
-      "avg20Premium": 8.33045,
-      "avg30Premium": 8.102166666666667,
+      "avg10Premium": 8.5645,
+      "avg20Premium": 8.325349999999998,
+      "avg30Premium": 8.0988,
       "avg7AmountWan": 15373.87862857143,
       "amountWan": 11779.5086,
       "operatingFee": 0.85,
       "return2025": null,
       "return2026": 6.389950846531955,
       "navReturn2025": 11.570778012956207,
-      "navReturn2026": 1.4774360448404744,
+      "navReturn2026": -1.4302519468054165,
       "navReturn2026Fitted": 0.938411412285789,
-      "fxStrippedReturn2026Fitted": 5.64946528884438,
-      "trackingDiff2026Fitted": 1.6879509880892263,
+      "fxStrippedReturn2026Fitted": 5.61308135056926,
+      "trackingDiff2026Fitted": 1.6427000007067205,
       "latestFittedNav": 1.7558236665167115,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 16.544274678769398,
-      "fxStrippedReturn2026": 6.232741882180148,
-      "qqqReturn2025": 17.71907627696825,
-      "qqqReturn2026": 7.110922364339567,
-      "trackingDiff2025": -1.174801598198849,
-      "trackingDiff2026": -0.8781804821594186,
+      "fxStrippedReturn2026": 3.134720213954778,
+      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2026": 3.9703813498625395,
+      "trackingDiff2025": -1.1747765976702906,
+      "trackingDiff2026": -0.8356611359077615,
       "maxDrawdown2026": -10.922992900054618,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -888,11 +888,11 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.061,
       "historyHighNav": 1.9139,
       "subscriptionLimitShares": 1000000.0,
-      "subscriptionLimitNav": 1.764,
-      "subscriptionLimitDate": "2026-12-10",
+      "subscriptionLimitNav": 1.7652,
+      "subscriptionLimitDate": "2026-12-11",
       "subscriptionLimitNote": "净申购上限",
-      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15965520261210.txt",
-      "subscriptionLimitAmount": 1764000.0,
+      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15965520261211.txt",
+      "subscriptionLimitAmount": 1765200.0,
       "exchangeShares": 2313143045.0,
       "scaleDate": "2026-12-11"
     },
@@ -910,42 +910,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.22192632046160732,
       "nav": 1.9402,
       "navDate": "2026-12-09",
-      "navForPremium": 1.9402,
-      "navForReturn": 1.9402,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.877137670834064,
+      "navForReturn": 1.8781219230322215,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 16.379754664467594,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 16.850785747627217,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 17.41446934768751,
-      "prevChinaCloseRealPremium": 17.948322081177782,
+      "chinaCloseRealPremium": 17.41887431746232,
+      "prevChinaCloseRealPremium": 17.93604869862635,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 17.378
+          "value": 17.384
         },
         {
           "date": "2026-12-03",
-          "value": 17.4
+          "value": 17.399
         },
         {
           "date": "2026-12-04",
-          "value": 16.958
+          "value": 17.063
         },
         {
           "date": "2026-12-07",
-          "value": 17.001
+          "value": 16.927
         },
         {
           "date": "2026-12-08",
@@ -953,11 +953,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 17.948
+          "value": 17.936
         },
         {
           "date": "2026-12-10",
-          "value": 17.414
+          "value": 17.419
         }
       ],
       "sessionAnchorNav": 1.9404268391571375,
@@ -966,7 +966,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克100ETF招商",
       "etfComPremiumRate": 16.37,
@@ -980,27 +980,27 @@ window.NASDAQ_ETF_FUNDS = {
       "margin5dNetBuyWan": 2330.1637,
       "margin10dNetBuyWan": 4282.466,
       "marginDataDate": "2026-12-09",
-      "avg10Premium": 17.561500000000002,
-      "avg20Premium": 17.140249999999995,
-      "avg30Premium": 16.332766666666664,
+      "avg10Premium": 17.553900000000002,
+      "avg20Premium": 17.134499999999996,
+      "avg30Premium": 16.3285,
       "avg7AmountWan": 10048.206300000002,
       "amountWan": 8593.0168,
       "operatingFee": 0.65,
       "return2025": 15.88785046728971,
       "return2026": 12.394225983076158,
       "navReturn2025": 17.41749124208716,
-      "navReturn2026": 1.5545668673122126,
-      "navReturn2026Fitted": 0.6596175304082186,
-      "fxStrippedReturn2026Fitted": 5.35765938330206,
-      "trackingDiff2026Fitted": 2.049223964134117,
-      "latestFittedNav": 1.9231019929184492,
+      "navReturn2026": -1.6947436256361526,
+      "navReturn2026Fitted": 0.6558412842523564,
+      "fxStrippedReturn2026Fitted": 5.317424806131088,
+      "trackingDiff2026Fitted": 1.989389544758824,
+      "latestFittedNav": 1.9230298477356416,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 22.651617162880267,
-      "fxStrippedReturn2026": 6.313487110618721,
+      "fxStrippedReturn2026": 2.8579793696908107,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 1.8790657715694437,
-      "trackingDiff2026": -0.45936497447649494,
+      "trackingDiff2026": -0.47005589168145345,
       "maxDrawdown2026": -13.76037959667853,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -1009,11 +1009,11 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.529,
       "historyHighNav": 2.2466,
       "subscriptionLimitShares": 1000000.0,
-      "subscriptionLimitNav": 1.9281,
-      "subscriptionLimitDate": "2026-12-10",
+      "subscriptionLimitNav": 1.9402,
+      "subscriptionLimitDate": "2026-12-11",
       "subscriptionLimitNote": "累计可申购上限",
-      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15965920261210.txt",
-      "subscriptionLimitAmount": 1928100.0,
+      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15965920261211.txt",
+      "subscriptionLimitAmount": 1940200.0,
       "exchangeShares": 4824744064.0,
       "scaleDate": "2026-12-11"
     },
@@ -1031,42 +1031,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.08892841262782003,
       "nav": 1.9604,
       "navDate": "2026-12-09",
-      "navForPremium": 1.9604,
-      "navForReturn": 1.9604,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.8966811101448815,
+      "navForReturn": 1.8976756096857885,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 14.82350540705979,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 15.445819003131266,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 15.848785533809796,
-      "prevChinaCloseRealPremium": 16.531774474591575,
+      "chinaCloseRealPremium": 15.853131764743367,
+      "prevChinaCloseRealPremium": 16.519648494142803,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 16.367
+          "value": 16.372
         },
         {
           "date": "2026-12-03",
-          "value": 16.428
+          "value": 16.427
         },
         {
           "date": "2026-12-04",
-          "value": 15.993
+          "value": 16.097
         },
         {
           "date": "2026-12-07",
-          "value": 15.468
+          "value": 15.395
         },
         {
           "date": "2026-12-08",
@@ -1074,11 +1074,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 16.532
+          "value": 16.52
         },
         {
           "date": "2026-12-10",
-          "value": 15.849
+          "value": 15.853
         }
       ],
       "sessionAnchorNav": 1.9605547043006173,
@@ -1087,7 +1087,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF汇添富",
       "etfComPremiumRate": 14.82,
@@ -1101,27 +1101,27 @@ window.NASDAQ_ETF_FUNDS = {
       "margin5dNetBuyWan": 1095.5409,
       "margin10dNetBuyWan": 1092.9784,
       "marginDataDate": "2026-12-09",
-      "avg10Premium": 16.362000000000002,
-      "avg20Premium": 15.800549999999998,
-      "avg30Premium": 15.122333333333334,
+      "avg10Premium": 16.354300000000002,
+      "avg20Premium": 15.794749999999999,
+      "avg30Premium": 15.1181,
       "avg7AmountWan": 10445.0699,
       "amountWan": 11812.5344,
       "operatingFee": 0.65,
       "return2025": 14.623419461242438,
       "return2026": 6.631927996210307,
       "navReturn2025": 17.240961666565724,
-      "navReturn2026": 1.260330578512403,
-      "navReturn2026Fitted": 0.36416059199158024,
-      "fxStrippedReturn2026Fitted": 5.0484127137453205,
-      "trackingDiff2026Fitted": 1.7399772945773773,
-      "latestFittedNav": 1.943050149060957,
+      "navReturn2026": -1.979565615403478,
+      "navReturn2026Fitted": 0.36039542990455864,
+      "fxStrippedReturn2026Fitted": 5.00829623343666,
+      "trackingDiff2026Fitted": 1.6802609720643957,
+      "latestFittedNav": 1.942977255522952,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 22.46721841882826,
-      "fxStrippedReturn2026": 6.005462697126163,
+      "fxStrippedReturn2026": 2.5599666750699246,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 1.694667027517438,
-      "trackingDiff2026": -0.767389387969053,
+      "trackingDiff2026": -0.7680685863023395,
       "maxDrawdown2026": -15.333593445181437,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -1130,11 +1130,11 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.563,
       "historyHighNav": 2.2789,
       "subscriptionLimitShares": 5000000.0,
-      "subscriptionLimitNav": 1.9481,
-      "subscriptionLimitDate": "2026-12-10",
+      "subscriptionLimitNav": 1.9604,
+      "subscriptionLimitDate": "2026-12-11",
       "subscriptionLimitNote": "净申购上限",
-      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15966020261210.txt",
-      "subscriptionLimitAmount": 9740500.0,
+      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15966020261211.txt",
+      "subscriptionLimitAmount": 9802000.0,
       "exchangeShares": 2609151363.0,
       "scaleDate": "2026-12-11"
     },
@@ -1152,42 +1152,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.15212981744423537,
       "nav": 1.6712,
       "navDate": "2026-12-09",
-      "navForPremium": 1.6712,
-      "navForReturn": 1.6712,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.6168831939665873,
+      "navForReturn": 1.6177309851875254,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 18.17855433221638,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 18.745107484795565,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 19.234670548769948,
-      "prevChinaCloseRealPremium": 19.861440973439937,
+      "chinaCloseRealPremium": 19.239143805965565,
+      "prevChinaCloseRealPremium": 19.848968516924458,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 18.768
+          "value": 18.774
         },
         {
           "date": "2026-12-03",
-          "value": 18.719
+          "value": 18.718
         },
         {
           "date": "2026-12-04",
-          "value": 19.086
+          "value": 19.193
         },
         {
           "date": "2026-12-07",
-          "value": 19.59
+          "value": 19.515
         },
         {
           "date": "2026-12-08",
@@ -1195,11 +1195,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 19.861
+          "value": 19.849
         },
         {
           "date": "2026-12-10",
-          "value": 19.235
+          "value": 19.239
         }
       ],
       "sessionAnchorNav": 1.6713195717053186,
@@ -1208,7 +1208,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF易方达",
       "etfComPremiumRate": 18.19,
@@ -1222,27 +1222,27 @@ window.NASDAQ_ETF_FUNDS = {
       "margin5dNetBuyWan": -86.9369,
       "margin10dNetBuyWan": 831.6539,
       "marginDataDate": "2026-12-09",
-      "avg10Premium": 19.358099999999997,
-      "avg20Premium": 18.871699999999997,
-      "avg30Premium": 18.14806666666667,
+      "avg10Premium": 19.350199999999997,
+      "avg20Premium": 18.86585,
+      "avg30Premium": 18.14376666666667,
       "avg7AmountWan": 3965.8411285714287,
       "amountWan": 2581.6682,
       "operatingFee": 0.6,
       "return2025": 15.898463593854384,
       "return2026": 12.471526195899774,
       "navReturn2025": 17.370557652588857,
-      "navReturn2026": 1.4077669902912593,
-      "navReturn2026Fitted": 0.5095518427169932,
-      "fxStrippedReturn2026Fitted": 5.200589746075224,
-      "trackingDiff2026Fitted": 1.8921543269072805,
-      "latestFittedNav": 1.656397414367976,
+      "navReturn2026": -1.8367120638637435,
+      "navReturn2026Fitted": 0.5057812262763139,
+      "fxStrippedReturn2026Fitted": 5.160415151543174,
+      "trackingDiff2026Fitted": 1.8323798901709099,
+      "latestFittedNav": 1.6563352746090336,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 22.602591412199267,
-      "fxStrippedReturn2026": 6.159808085490304,
+      "fxStrippedReturn2026": 2.709436074765148,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 1.830040020888446,
-      "trackingDiff2026": -0.613043999604912,
+      "trackingDiff2026": -0.6185991866071161,
       "maxDrawdown2026": -13.37262012692656,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -1251,11 +1251,11 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.206,
       "historyHighNav": 1.9415,
       "subscriptionLimitShares": 1000000.0,
-      "subscriptionLimitNav": 1.6607,
-      "subscriptionLimitDate": "2026-12-10",
+      "subscriptionLimitNav": 1.6712,
+      "subscriptionLimitDate": "2026-12-11",
       "subscriptionLimitNote": "净申购上限",
-      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15969620261210.txt",
-      "subscriptionLimitAmount": 1660700.0,
+      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15969620261211.txt",
+      "subscriptionLimitAmount": 1671200.0,
       "exchangeShares": 3046824034.0,
       "scaleDate": "2026-12-11"
     },
@@ -1273,42 +1273,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.19329896907216426,
       "nav": 1.3403,
       "navDate": "2026-12-09",
-      "navForPremium": 1.3403,
-      "navForReturn": 1.3403,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.2967237885042338,
+      "navForReturn": 1.2974037083945373,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 16.018801760799818,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 16.525264659508963,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 17.055055632032136,
-      "prevChinaCloseRealPremium": 17.617656734613284,
+      "chinaCloseRealPremium": 17.0594471178934,
+      "prevChinaCloseRealPremium": 17.60541776020117,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 16.698
+          "value": 16.704
         },
         {
           "date": "2026-12-03",
-          "value": 17.121
+          "value": 17.12
         },
         {
           "date": "2026-12-04",
-          "value": 16.62
+          "value": 16.724
         },
         {
           "date": "2026-12-07",
-          "value": 16.807
+          "value": 16.733
         },
         {
           "date": "2026-12-08",
@@ -1316,11 +1316,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 17.618
+          "value": 17.605
         },
         {
           "date": "2026-12-10",
-          "value": 17.055
+          "value": 17.059
         }
       ],
       "sessionAnchorNav": 1.3404023257048774,
@@ -1329,7 +1329,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF广发",
       "etfComPremiumRate": 16.02,
@@ -1343,27 +1343,27 @@ window.NASDAQ_ETF_FUNDS = {
       "margin5dNetBuyWan": 3478.7356,
       "margin10dNetBuyWan": 2971.1017,
       "marginDataDate": "2026-12-09",
-      "avg10Premium": 17.2032,
-      "avg20Premium": 17.106950000000005,
-      "avg30Premium": 16.699933333333334,
+      "avg10Premium": 17.1954,
+      "avg20Premium": 17.10125,
+      "avg30Premium": 16.6957,
       "avg7AmountWan": 85109.68545714286,
       "amountWan": 85030.215,
       "operatingFee": 1.0,
       "return2025": 14.784727863525582,
       "return2026": 8.74125874125875,
       "navReturn2025": 16.41048034934498,
-      "navReturn2026": 0.5551804336409338,
-      "navReturn2026Fitted": -0.3350049106331632,
-      "fxStrippedReturn2026Fitted": 4.316615368540422,
-      "trackingDiff2026Fitted": 1.0081799493724786,
-      "latestFittedNav": 1.3284347195461705,
+      "navReturn2026": -2.6630873738061833,
+      "navReturn2026Fitted": -0.33874384352217124,
+      "fxStrippedReturn2026Fitted": 4.276778351129185,
+      "trackingDiff2026Fitted": 0.9487430897569205,
+      "latestFittedNav": 1.328384883309693,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 21.599716690566375,
-      "fxStrippedReturn2026": 5.267268707920403,
+      "fxStrippedReturn2026": 1.8447895877249376,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 0.82716529925555,
-      "trackingDiff2026": -1.5055833771748128,
+      "trackingDiff2026": -1.4832456736473265,
       "maxDrawdown2026": -15.43244771057094,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -1372,11 +1372,11 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 1.769,
       "historyHighNav": 1.5657,
       "subscriptionLimitShares": 1300000.0,
-      "subscriptionLimitNav": 1.3319,
-      "subscriptionLimitDate": "2026-12-10",
+      "subscriptionLimitNav": 1.3403,
+      "subscriptionLimitDate": "2026-12-11",
       "subscriptionLimitNote": "净申购上限",
-      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15994120261210.txt",
-      "subscriptionLimitAmount": 1731470.0,
+      "subscriptionLimitSource": "https://reportdocs.static.szse.cn/files/text/etf/ETF15994120261211.txt",
+      "subscriptionLimitAmount": 1742390.0,
       "exchangeShares": 22997310164.0,
       "scaleDate": "2026-12-11"
     },
@@ -1394,42 +1394,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.015678896205706394,
       "nav": 5.8114,
       "navDate": "2026-12-09",
-      "navForPremium": 5.588257729297205,
-      "navForReturn": 5.589262344849805,
+      "navForPremium": 5.589520924218522,
+      "navForReturn": 5.592451715253079,
       "navForPremiumDate": "2026-12-10",
       "navForPremiumSource": "estimated",
-      "estimateNdxReturn": -3.837098866995736,
-      "estimateFxReturn": 0.017977258767665205,
+      "estimateNdxReturn": -3.8153617721417454,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 9.767009670647342,
-      "chinaCloseFutureChangePct": -0.9649848889219462,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.9692126430902801,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": 1.1366,
       "futureProxySymbol": "nasdaq100",
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 10.300221361372452,
-      "prevChinaCloseFutureChangePct": -1.225398869464305,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.2136980122037995,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 10.855173787507177,
-      "prevChinaCloseRealPremium": 11.401985944635307,
+      "chinaCloseRealPremium": 10.859906340237192,
+      "prevChinaCloseRealPremium": 11.388790808165528,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 10.605
+          "value": 10.611
         },
         {
           "date": "2026-12-03",
-          "value": 10.564
+          "value": 10.563
         },
         {
           "date": "2026-12-04",
-          "value": 9.754
+          "value": 9.866
         },
         {
           "date": "2026-12-07",
-          "value": 11.634
+          "value": 11.554
         },
         {
           "date": "2026-12-08",
@@ -1437,11 +1437,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 11.402
+          "value": 11.389
         },
         {
           "date": "2026-12-10",
-          "value": 10.855
+          "value": 10.86
         }
       ],
       "sessionAnchorNav": 5.812993967899406,
@@ -1459,27 +1459,27 @@ window.NASDAQ_ETF_FUNDS = {
       "etfComDealBalance": null,
       "etfComUnitNav": null,
       "etfComNavDate": null,
-      "avg10Premium": 11.2813,
-      "avg20Premium": 11.592499999999998,
-      "avg30Premium": 11.391966666666669,
+      "avg10Premium": 11.274099999999999,
+      "avg20Premium": 11.5866,
+      "avg30Premium": 11.387566666666666,
       "avg7AmountWan": 9864.274057142857,
       "amountWan": 11630.4931,
       "operatingFee": 1.0,
       "return2025": null,
       "return2026": 4.334314687602214,
       "navReturn2025": 18.859721082854808,
-      "navReturn2026": -3.5602466552245637,
-      "navReturn2026Fitted": -0.7116642371738258,
-      "fxStrippedReturn2026Fitted": 3.9223763876777396,
-      "trackingDiff2026Fitted": 0.6139409685097963,
-      "latestFittedNav": 5.754354787470353,
+      "navReturn2026": -3.5052157627669556,
+      "navReturn2026Fitted": -0.7159028054713024,
+      "fxStrippedReturn2026Fitted": 3.8821523651135115,
+      "trackingDiff2026Fitted": 0.5541171037412473,
+      "latestFittedNav": 5.754109137006106,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 24.158137362038733,
-      "fxStrippedReturn2026": 0.9408433410655892,
+      "fxStrippedReturn2026": 0.9636604634744916,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 3.3084354191679433,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 3.3855859707279112,
-      "trackingDiff2026": -2.367592078102354,
+      "trackingDiff2026": -2.3643747978977725,
       "maxDrawdown2026": -18.27182718271827,
       "subscribeStatus": "暂停申购",
       "redeemStatus": "开放赎回",
@@ -1505,42 +1505,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": -0.2949852507374562,
       "nav": 4.042,
       "navDate": "2026-12-09",
-      "navForPremium": 4.042,
-      "navForReturn": 4.042,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 3.9106282132676795,
+      "navForReturn": 3.9126786992149225,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 8.708560118753095,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 9.686893324705048,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 9.647410588605254,
-      "prevChinaCloseRealPremium": 10.689208716209752,
+      "chinaCloseRealPremium": 9.651524166192527,
+      "prevChinaCloseRealPremium": 10.677690697310304,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 9.737
+          "value": 9.742
         },
         {
           "date": "2026-12-03",
-          "value": 9.518
+          "value": 9.517
         },
         {
           "date": "2026-12-04",
-          "value": 9.392
+          "value": 9.49
         },
         {
           "date": "2026-12-07",
-          "value": 9.993
+          "value": 9.923
         },
         {
           "date": "2026-12-08",
@@ -1548,11 +1548,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 10.689
+          "value": 10.678
         },
         {
           "date": "2026-12-10",
-          "value": 9.647
+          "value": 9.652
         }
       ],
       "sessionAnchorNav": 4.0434923677952845,
@@ -1570,27 +1570,27 @@ window.NASDAQ_ETF_FUNDS = {
       "etfComDealBalance": null,
       "etfComUnitNav": null,
       "etfComNavDate": null,
-      "avg10Premium": 10.356000000000002,
-      "avg20Premium": 10.4353,
-      "avg30Premium": 9.898033333333334,
+      "avg10Premium": 10.3485,
+      "avg20Premium": 10.429799999999998,
+      "avg30Premium": 9.894,
       "avg7AmountWan": 1750.1155142857144,
       "amountWan": 1623.266,
       "operatingFee": 0.6,
       "return2025": null,
       "return2026": 7.748896517900938,
       "navReturn2025": 15.293123050462064,
-      "navReturn2026": 2.2023312852410992,
-      "navReturn2026Fitted": 1.3272289346060617,
-      "fxStrippedReturn2026Fitted": 6.056429919586237,
-      "trackingDiff2026Fitted": 2.7479945004182937,
-      "latestFittedNav": 4.007390577134735,
+      "navReturn2026": -1.0675693642083872,
+      "navReturn2026Fitted": 1.3234276430043712,
+      "fxStrippedReturn2026Fitted": 6.015928491981892,
+      "trackingDiff2026Fitted": 2.687893230609628,
+      "latestFittedNav": 4.0072402398531795,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 20.432550894337776,
-      "fxStrippedReturn2026": 6.991606236331482,
+      "fxStrippedReturn2026": 3.5141993890707823,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": -0.34000049697304746,
-      "trackingDiff2026": 0.21875415123626674,
+      "trackingDiff2026": 0.1861641276985182,
       "maxDrawdown2026": -12.33595800524936,
       "subscribeStatus": "暂停申购",
       "redeemStatus": "开放赎回",
@@ -1615,30 +1615,30 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.1425855513307983,
       "nav": 1.7939,
       "navDate": "2026-12-09",
-      "navForPremium": 1.7939,
-      "navForReturn": 1.7939,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.7355857276795554,
+      "navForReturn": 1.736495758996971,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 17.453592730921464,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 18.023223200762907,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 18.499165686371576,
-      "prevChinaCloseRealPremium": 19.129522169899047,
+      "chinaCloseRealPremium": 18.503611350062666,
+      "prevChinaCloseRealPremium": 19.11712587486949,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 18.761
+          "value": 18.767
         },
         {
           "date": "2026-12-03",
@@ -1646,11 +1646,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-04",
-          "value": 18.234
+          "value": 18.34
         },
         {
           "date": "2026-12-07",
-          "value": 18.465
+          "value": 18.39
         },
         {
           "date": "2026-12-08",
@@ -1658,11 +1658,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 19.13
+          "value": 19.117
         },
         {
           "date": "2026-12-10",
-          "value": 18.499
+          "value": 18.504
         }
       ],
       "sessionAnchorNav": 1.7940898864303032,
@@ -1671,7 +1671,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF国泰",
       "etfComPremiumRate": 17.44,
@@ -1680,32 +1680,32 @@ window.NASDAQ_ETF_FUNDS = {
       "etfComDealBalance": 227258403.0,
       "etfComUnitNav": 1.7939,
       "etfComNavDate": "2026-12-09",
-      "marginBalanceYi": 14.53078618,
-      "marginDayNetBuyWan": -174.7249,
-      "margin5dNetBuyWan": -427.7528,
-      "margin10dNetBuyWan": -650.5297,
-      "marginDataDate": "2026-12-09",
-      "avg10Premium": 19.0203,
-      "avg20Premium": 18.785050000000002,
-      "avg30Premium": 18.477099999999997,
+      "marginBalanceYi": 14.54631556,
+      "marginDayNetBuyWan": 155.2938,
+      "margin5dNetBuyWan": -505.5751,
+      "margin10dNetBuyWan": -731.6721,
+      "marginDataDate": "2026-12-10",
+      "avg10Premium": 19.012499999999996,
+      "avg20Premium": 18.779250000000005,
+      "avg30Premium": 18.472766666666665,
       "avg7AmountWan": 27680.294171428573,
       "amountWan": 22725.8403,
       "operatingFee": 0.8,
       "return2025": 16.881522406384274,
       "return2026": 9.170984455958564,
       "navReturn2025": 16.985488126649063,
-      "navReturn2026": 1.150267831970675,
-      "navReturn2026Fitted": 0.25777222772687125,
-      "fxStrippedReturn2026Fitted": 4.9370589323626035,
-      "trackingDiff2026Fitted": 1.6286235131946603,
-      "latestFittedNav": 1.7780715904587363,
+      "navReturn2026": -2.086509219229149,
+      "navReturn2026Fitted": 0.25401105679998537,
+      "fxStrippedReturn2026Fitted": 4.896984976464025,
+      "trackingDiff2026Fitted": 1.5689497150917608,
+      "latestFittedNav": 1.7780048860923476,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 22.200356620967998,
-      "fxStrippedReturn2026": 5.890242330905582,
+      "fxStrippedReturn2026": 2.448070288226356,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 1.4278052296571753,
-      "trackingDiff2026": -0.8826097541896338,
+      "trackingDiff2026": -0.879964973145908,
       "maxDrawdown2026": -14.625,
       "subscribeStatus": "暂停申购",
       "redeemStatus": "场内卖出",
@@ -1714,13 +1714,13 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.4,
       "historyHighNav": 2.087,
       "subscriptionLimitShares": 2500000.0,
-      "subscriptionLimitNav": 1.7827,
-      "subscriptionLimitDate": "20261210",
+      "subscriptionLimitNav": 1.7939,
+      "subscriptionLimitDate": "20261211",
       "subscriptionLimitNote": "累计可申购上限",
       "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513100",
       "exchangeShares": 9684610600.0,
       "scaleDate": "2026-12-10",
-      "subscriptionLimitAmount": 4456750.0
+      "subscriptionLimitAmount": 4484750.0
     },
     {
       "code": "513110",
@@ -1736,42 +1736,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.08561643835618415,
       "nav": 2.0602,
       "navDate": "2026-12-09",
-      "navForPremium": 2.0602,
-      "navForReturn": 2.0602,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.9932181967294056,
+      "navForReturn": 1.9942633142090769,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 13.48412775458694,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 14.095926540978798,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 14.491490472633917,
-      "prevChinaCloseRealPremium": 15.161128449240202,
+      "chinaCloseRealPremium": 14.495785782724813,
+      "prevChinaCloseRealPremium": 15.149145094500005,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 14.549
+          "value": 14.554
         },
         {
           "date": "2026-12-03",
-          "value": 14.878
+          "value": 14.877
         },
         {
           "date": "2026-12-04",
-          "value": 14.669
+          "value": 14.771
         },
         {
           "date": "2026-12-07",
-          "value": 14.326
+          "value": 14.254
         },
         {
           "date": "2026-12-08",
@@ -1779,11 +1779,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 15.161
+          "value": 15.149
         },
         {
           "date": "2026-12-10",
-          "value": 14.491
+          "value": 14.496
         }
       ],
       "sessionAnchorNav": 2.0604697962671117,
@@ -1792,7 +1792,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF华泰柏瑞",
       "etfComPremiumRate": 13.48,
@@ -1801,32 +1801,32 @@ window.NASDAQ_ETF_FUNDS = {
       "etfComDealBalance": 194313423.0,
       "etfComUnitNav": 2.0602,
       "etfComNavDate": "2026-12-09",
-      "marginBalanceYi": 4.07279864,
-      "marginDayNetBuyWan": -374.909,
-      "margin5dNetBuyWan": -1615.422,
-      "margin10dNetBuyWan": 2446.2249,
-      "marginDataDate": "2026-12-09",
-      "avg10Premium": 14.7567,
-      "avg20Premium": 14.2774,
-      "avg30Premium": 13.663266666666665,
+      "marginBalanceYi": 3.90484038,
+      "marginDayNetBuyWan": -1679.5826,
+      "margin5dNetBuyWan": 923.814,
+      "margin10dNetBuyWan": 1998.3771,
+      "marginDataDate": "2026-12-10",
+      "avg10Premium": 14.749200000000002,
+      "avg20Premium": 14.271799999999999,
+      "avg30Premium": 13.659133333333333,
       "avg7AmountWan": 21108.726671428572,
       "amountWan": 19431.3423,
       "operatingFee": 1.0,
       "return2025": 14.85683414370611,
       "return2026": 8.542246982358414,
       "navReturn2025": 16.596206581352835,
-      "navReturn2026": 0.9456612278896603,
-      "navReturn2026Fitted": 0.057482593392066406,
-      "fxStrippedReturn2026Fitted": 4.727421268421783,
-      "trackingDiff2026Fitted": 1.4189858492538399,
-      "latestFittedNav": 2.042073162248539,
+      "navReturn2026": -2.285103914494746,
+      "navReturn2026Fitted": 0.053728936331998156,
+      "fxStrippedReturn2026Fitted": 4.68742737013661,
+      "trackingDiff2026Fitted": 1.3593921087643457,
+      "latestFittedNav": 2.0419965538616,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 21.79372205096337,
-      "fxStrippedReturn2026": 5.676047713797572,
+      "fxStrippedReturn2026": 2.2402782553083256,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 1.0211706596525483,
-      "trackingDiff2026": -1.0968043712976439,
+      "trackingDiff2026": -1.0877570060639385,
       "maxDrawdown2026": -15.610859728506787,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -1835,13 +1835,13 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.652,
       "historyHighNav": 2.3965,
       "subscriptionLimitShares": 2000000.0,
-      "subscriptionLimitNav": 2.0474,
-      "subscriptionLimitDate": "20261210",
+      "subscriptionLimitNav": 2.0602,
+      "subscriptionLimitDate": "20261211",
       "subscriptionLimitNote": "累计可申购上限",
       "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513110",
       "exchangeShares": 2308435000.0,
       "scaleDate": "2026-12-10",
-      "subscriptionLimitAmount": 4094800.0
+      "subscriptionLimitAmount": 4120400.0
     },
     {
       "code": "513300",
@@ -1857,42 +1857,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.0,
       "nav": 2.2299,
       "navDate": "2026-12-09",
-      "navForPremium": 2.2299,
-      "navForReturn": 2.2299,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 2.1574126841811925,
+      "navForReturn": 2.1585438948588807,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 15.11726983272792,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 15.865493116677952,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 16.16709680728419,
-      "prevChinaCloseRealPremium": 17.082768301116502,
+      "chinaCloseRealPremium": 16.171454980115072,
+      "prevChinaCloseRealPremium": 17.070584985744297,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 16.428
+          "value": 16.434
         },
         {
           "date": "2026-12-03",
-          "value": 16.464
+          "value": 16.463
         },
         {
           "date": "2026-12-04",
-          "value": 16.121
+          "value": 16.225
         },
         {
           "date": "2026-12-07",
-          "value": 15.681
+          "value": 15.607
         },
         {
           "date": "2026-12-08",
@@ -1900,11 +1900,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 17.083
+          "value": 17.071
         },
         {
           "date": "2026-12-10",
-          "value": 16.167
+          "value": 16.171
         }
       ],
       "sessionAnchorNav": 2.229655098101945,
@@ -1913,7 +1913,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克ETF华夏",
       "etfComPremiumRate": 15.12,
@@ -1922,32 +1922,32 @@ window.NASDAQ_ETF_FUNDS = {
       "etfComDealBalance": 261902570.0,
       "etfComUnitNav": 2.2299,
       "etfComNavDate": "2026-12-09",
-      "marginBalanceYi": 20.42921394,
-      "marginDayNetBuyWan": -519.4477,
-      "margin5dNetBuyWan": -1866.1015,
-      "margin10dNetBuyWan": 10.9214,
-      "marginDataDate": "2026-12-09",
-      "avg10Premium": 16.5912,
-      "avg20Premium": 16.23265,
-      "avg30Premium": 15.401033333333336,
+      "marginBalanceYi": 20.32017781,
+      "marginDayNetBuyWan": -1090.3613,
+      "margin5dNetBuyWan": -282.2873,
+      "margin10dNetBuyWan": 371.0477,
+      "marginDataDate": "2026-12-10",
+      "avg10Premium": 16.583399999999997,
+      "avg20Premium": 16.226850000000002,
+      "avg30Premium": 15.396733333333339,
       "avg7AmountWan": 30995.843,
       "amountWan": 26190.257,
       "operatingFee": 0.8,
       "return2025": 10.31518624641834,
       "return2026": 9.420289855072461,
       "navReturn2025": 14.721658074259224,
-      "navReturn2026": 1.22106218792557,
-      "navReturn2026Fitted": 0.3063057345176867,
-      "fxStrippedReturn2026Fitted": 4.987857622071523,
-      "trackingDiff2026Fitted": 1.67942220290358,
-      "latestFittedNav": 2.2097479153314246,
+      "navReturn2026": -2.0179802606045905,
+      "navReturn2026Fitted": 0.30254274285597127,
+      "fxStrippedReturn2026Fitted": 4.94776426688277,
+      "trackingDiff2026Fitted": 1.6197290055105062,
+      "latestFittedNav": 2.209665016625117,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 19.835611692675602,
-      "fxStrippedReturn2026": 5.964354161436547,
+      "fxStrippedReturn2026": 2.5197729669273805,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": -0.9369396986352196,
-      "trackingDiff2026": -0.8084979236586687,
+      "trackingDiff2026": -0.8082622944448836,
       "maxDrawdown2026": -14.364640883977897,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -1956,13 +1956,13 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.896,
       "historyHighNav": 2.5835,
       "subscriptionLimitShares": 750000.0,
-      "subscriptionLimitNav": 2.2155,
-      "subscriptionLimitDate": "20261210",
+      "subscriptionLimitNav": 2.2299,
+      "subscriptionLimitDate": "20261211",
       "subscriptionLimitNote": "净申购上限",
       "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513300",
       "exchangeShares": 5552921000.0,
       "scaleDate": "2026-12-10",
-      "subscriptionLimitAmount": 1661625.0
+      "subscriptionLimitAmount": 1672425.0000000002
     },
     {
       "code": "513390",
@@ -1978,42 +1978,42 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.04327131112071836,
       "nav": 2.0138,
       "navDate": "2026-12-09",
-      "navForPremium": 2.0138,
-      "navForReturn": 2.0138,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.9483454497091217,
+      "navForReturn": 1.9493670387600697,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 14.807826000595892,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 15.480711573056173,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 15.830937722469884,
-      "prevChinaCloseRealPremium": 16.569307518463017,
+      "chinaCloseRealPremium": 15.835283283817558,
+      "prevChinaCloseRealPremium": 16.55717763242748,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 16.173
+          "value": 16.179
         },
         {
           "date": "2026-12-03",
-          "value": 16.366
+          "value": 16.365
         },
         {
           "date": "2026-12-04",
-          "value": 16.078
+          "value": 16.182
         },
         {
           "date": "2026-12-07",
-          "value": 15.614
+          "value": 15.54
         },
         {
           "date": "2026-12-08",
@@ -2021,11 +2021,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 16.569
+          "value": 16.557
         },
         {
           "date": "2026-12-10",
-          "value": 15.831
+          "value": 15.835
         }
       ],
       "sessionAnchorNav": 2.013994186256555,
@@ -2034,7 +2034,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指100ETF博时",
       "etfComPremiumRate": 14.81,
@@ -2043,32 +2043,32 @@ window.NASDAQ_ETF_FUNDS = {
       "etfComDealBalance": 68943596.0,
       "etfComUnitNav": 2.0138,
       "etfComNavDate": "2026-12-09",
-      "marginBalanceYi": 4.24453909,
-      "marginDayNetBuyWan": 388.6579,
-      "margin5dNetBuyWan": -288.0047,
-      "margin10dNetBuyWan": 1489.1546,
-      "marginDataDate": "2026-12-09",
-      "avg10Premium": 16.2803,
-      "avg20Premium": 15.804600000000002,
-      "avg30Premium": 15.082566666666663,
+      "marginBalanceYi": 4.19633105,
+      "marginDayNetBuyWan": -482.0805,
+      "margin5dNetBuyWan": -609.594,
+      "margin10dNetBuyWan": 630.9711,
+      "marginDataDate": "2026-12-10",
+      "avg10Premium": 16.2727,
+      "avg20Premium": 15.798850000000002,
+      "avg30Premium": 15.078300000000002,
       "avg7AmountWan": 9776.324114285715,
       "amountWan": 6894.3596,
       "operatingFee": 0.65,
       "return2025": 15.832875206157237,
       "return2026": 8.493664946034718,
       "navReturn2025": 17.12014134275619,
-      "navReturn2026": 1.2621310403781338,
-      "navReturn2026Fitted": 0.367702701227679,
-      "fxStrippedReturn2026Fitted": 5.052120142280736,
-      "trackingDiff2026Fitted": 1.7436847231127928,
-      "latestFittedNav": 1.9960125036193144,
+      "navReturn2026": -1.9778227605938725,
+      "navReturn2026Fitted": 0.36393740625837445,
+      "fxStrippedReturn2026Fitted": 5.012002246158298,
+      "trackingDiff2026Fitted": 1.683966984786034,
+      "latestFittedNav": 1.9959376231982604,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 22.341012280844687,
-      "fxStrippedReturn2026": 6.007347529933393,
+      "fxStrippedReturn2026": 2.561790245148088,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 1.5684608895338625,
-      "trackingDiff2026": -0.7655045551618223,
+      "trackingDiff2026": -0.7662450162241763,
       "maxDrawdown2026": -13.861003861003862,
       "subscribeStatus": "暂停申购",
       "redeemStatus": "场内卖出",
@@ -2077,13 +2077,13 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.59,
       "historyHighNav": 2.3406,
       "subscriptionLimitShares": 1000000.0,
-      "subscriptionLimitNav": 2.0012,
-      "subscriptionLimitDate": "20261210",
+      "subscriptionLimitNav": 2.0138,
+      "subscriptionLimitDate": "20261211",
       "subscriptionLimitNote": "累计可申购上限",
       "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513390",
       "exchangeShares": 2806379099.9999995,
       "scaleDate": "2026-12-10",
-      "subscriptionLimitAmount": 2001199.9999999998
+      "subscriptionLimitAmount": 2013799.9999999998
     },
     {
       "code": "513500",
@@ -2099,12 +2099,12 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.0,
       "nav": 2.3021,
       "navDate": "2026-12-09",
-      "navForPremium": 2.3021,
-      "navForReturn": 2.3021,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 2.234964806498814,
+      "navForReturn": 2.2361366806014864,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -2.913997878609542,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 10.59467442769646,
       "chinaCloseFutureChangePct": -0.4680455656124183,
       "chinaCloseFutureRawPct": -0.4680455656124183,
@@ -2114,27 +2114,27 @@ window.NASDAQ_ETF_FUNDS = {
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 10.63792803754562,
-      "prevChinaCloseFutureChangePct": -0.6162638573297574,
-      "prevChinaCloseFutureRawPct": -0.6162638573297574,
+      "prevChinaCloseFutureChangePct": -0.612821042484335,
+      "prevChinaCloseFutureRawPct": -0.612821042484335,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
       "chinaCloseRealPremium": 11.153135010082703,
-      "prevChinaCloseRealPremium": 11.166862233505137,
+      "prevChinaCloseRealPremium": 11.163011365338548,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 9.65
+          "value": 9.649
         },
         {
           "date": "2026-12-03",
-          "value": 10.488
+          "value": 10.487
         },
         {
           "date": "2026-12-04",
-          "value": 10.005
+          "value": 10.031
         },
         {
           "date": "2026-12-07",
-          "value": 9.832
+          "value": 9.806
         },
         {
           "date": "2026-12-08",
@@ -2142,7 +2142,7 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 11.167
+          "value": 11.163
         },
         {
           "date": "2026-12-10",
@@ -2155,7 +2155,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.01363771635922717,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:51",
+      "etfComServerTime": "2026-12-11 08:14:05",
       "etfComIndexCode": "SPTR500N",
       "etfComName": "标普500ETF博时",
       "etfComPremiumRate": 10.59,
@@ -2164,32 +2164,32 @@ window.NASDAQ_ETF_FUNDS = {
       "etfComDealBalance": 103106599.0,
       "etfComUnitNav": 2.3021,
       "etfComNavDate": "2026-12-09",
-      "marginBalanceYi": 2.48158428,
-      "marginDayNetBuyWan": 26.2,
-      "margin5dNetBuyWan": 2571.6565,
-      "margin10dNetBuyWan": 2043.1991,
-      "marginDataDate": "2026-12-09",
-      "avg10Premium": 10.169500000000001,
-      "avg20Premium": 9.971499999999999,
-      "avg30Premium": 9.888166666666667,
+      "marginBalanceYi": 2.47329793,
+      "marginDayNetBuyWan": -82.8635,
+      "margin5dNetBuyWan": 2111.0833,
+      "margin10dNetBuyWan": 1201.8078,
+      "marginDataDate": "2026-12-10",
+      "avg10Premium": 10.1611,
+      "avg20Premium": 9.966400000000002,
+      "avg30Premium": 9.884733333333335,
       "avg7AmountWan": 16391.327299999997,
       "amountWan": 10310.6599,
       "operatingFee": 0.85,
       "return2025": null,
       "return2026": 3.1604538087520284,
       "navReturn2025": 13.892365456821022,
-      "navReturn2026": 1.1912087912087976,
+      "navReturn2026": -1.7082777757588374,
       "navReturn2026Fitted": 0.6827993667802179,
-      "fxStrippedReturn2026Fitted": 5.381923175280234,
-      "trackingDiff2026Fitted": 1.420408874525081,
+      "fxStrippedReturn2026Fitted": 5.345631374108861,
+      "trackingDiff2026Fitted": 1.3752500242463217,
       "latestFittedNav": 2.2905336855942497,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 18.969351652931408,
-      "fxStrippedReturn2026": 5.933101813019714,
-      "qqqReturn2025": 17.71907627696825,
-      "qqqReturn2026": 7.110922364339567,
-      "trackingDiff2025": 1.2502753759631613,
-      "trackingDiff2026": -1.1778205513198525,
+      "fxStrippedReturn2026": 2.843818424636124,
+      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2026": 3.9703813498625395,
+      "trackingDiff2025": 1.2503003764917198,
+      "trackingDiff2026": -1.1265629252264153,
       "maxDrawdown2026": -12.925445705024307,
       "subscribeStatus": "暂停申购",
       "redeemStatus": "场内卖出",
@@ -2198,13 +2198,13 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.778,
       "historyHighNav": 2.5023,
       "subscriptionLimitShares": 1000000.0,
-      "subscriptionLimitNav": 2.3012,
-      "subscriptionLimitDate": "20261210",
+      "subscriptionLimitNav": 2.3021,
+      "subscriptionLimitDate": "20261211",
       "subscriptionLimitNote": "累计可申购上限",
       "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513500",
       "exchangeShares": 10684638600.000002,
       "scaleDate": "2026-12-10",
-      "subscriptionLimitAmount": 2301200.0
+      "subscriptionLimitAmount": 2302100.0
     },
     {
       "code": "513650",
@@ -2220,12 +2220,12 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.31496062992126816,
       "nav": 1.7548,
       "navDate": "2026-12-09",
-      "navForPremium": 1.7548,
-      "navForReturn": 1.7548,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.7036348259834913,
+      "navForReturn": 1.7045281042701002,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -2.913997878609542,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 8.901299293366783,
       "chinaCloseFutureChangePct": -0.4680455656124183,
       "chinaCloseFutureRawPct": -0.4680455656124183,
@@ -2235,27 +2235,27 @@ window.NASDAQ_ETF_FUNDS = {
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 8.60889395667046,
-      "prevChinaCloseFutureChangePct": -0.6162638573297574,
-      "prevChinaCloseFutureRawPct": -0.6162638573297574,
+      "prevChinaCloseFutureChangePct": -0.612821042484335,
+      "prevChinaCloseFutureRawPct": -0.612821042484335,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
       "chinaCloseRealPremium": 9.457720752475796,
-      "prevChinaCloseRealPremium": 9.122564923643605,
+      "prevChinaCloseRealPremium": 9.118784870819585,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 8.118
+          "value": 8.117
         },
         {
           "date": "2026-12-03",
-          "value": 8.929
+          "value": 8.928
         },
         {
           "date": "2026-12-04",
-          "value": 8.094
+          "value": 8.119
         },
         {
           "date": "2026-12-07",
-          "value": 8.068
+          "value": 8.042
         },
         {
           "date": "2026-12-08",
@@ -2263,7 +2263,7 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 9.123
+          "value": 9.119
         },
         {
           "date": "2026-12-10",
@@ -2276,7 +2276,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.01363771635922717,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:49",
+      "etfComServerTime": "2026-12-11 08:14:03",
       "etfComIndexCode": "SPX",
       "etfComName": "标普500ETF南方",
       "etfComPremiumRate": 8.9,
@@ -2285,32 +2285,32 @@ window.NASDAQ_ETF_FUNDS = {
       "etfComDealBalance": 286201061.0,
       "etfComUnitNav": 1.7548,
       "etfComNavDate": "2026-12-09",
-      "marginBalanceYi": 2.48639861,
-      "marginDayNetBuyWan": 676.513,
-      "margin5dNetBuyWan": -1897.2246,
-      "margin10dNetBuyWan": 3493.8936,
-      "marginDataDate": "2026-12-09",
-      "avg10Premium": 8.384400000000001,
-      "avg20Premium": 8.2004,
-      "avg30Premium": 8.0756,
+      "marginBalanceYi": 2.54011426,
+      "marginDayNetBuyWan": 537.1566,
+      "margin5dNetBuyWan": -1652.4039,
+      "margin10dNetBuyWan": 3282.8818,
+      "marginDataDate": "2026-12-10",
+      "avg10Premium": 8.3761,
+      "avg20Premium": 8.195350000000001,
+      "avg30Premium": 8.0723,
       "avg7AmountWan": 31258.98772857143,
       "amountWan": 28620.1061,
       "operatingFee": 0.65,
       "return2025": null,
       "return2026": 4.540481400437635,
       "navReturn2025": 13.816437816175009,
-      "navReturn2026": 1.2930039251904946,
+      "navReturn2026": -1.608860293806269,
       "navReturn2026Fitted": 0.7780872920454707,
-      "fxStrippedReturn2026Fitted": 5.4816584317787465,
-      "trackingDiff2026Fitted": 1.520144131023593,
+      "fxStrippedReturn2026Fitted": 5.4453322834253415,
+      "trackingDiff2026Fitted": 1.474950933562802,
       "latestFittedNav": 1.7458795842473958,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 18.89003938170093,
-      "fxStrippedReturn2026": 6.03966714039319,
-      "qqqReturn2025": 17.71907627696825,
-      "qqqReturn2026": 7.110922364339567,
-      "trackingDiff2025": 1.1709631047326807,
-      "trackingDiff2026": -1.0712552239463768,
+      "fxStrippedReturn2026": 2.9478401390877096,
+      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2026": 3.9703813498625395,
+      "trackingDiff2025": 1.1709881052612392,
+      "trackingDiff2026": -1.02254121077483,
       "maxDrawdown2026": -11.584699453551906,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -2319,13 +2319,13 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.06,
       "historyHighNav": 1.9068,
       "subscriptionLimitShares": 10000000.0,
-      "subscriptionLimitNav": 1.754,
-      "subscriptionLimitDate": "20261210",
+      "subscriptionLimitNav": 1.7548,
+      "subscriptionLimitDate": "20261211",
       "subscriptionLimitNote": "累计可申购上限",
       "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513650",
       "exchangeShares": 5461734000.0,
       "scaleDate": "2026-12-10",
-      "subscriptionLimitAmount": 17540000.0
+      "subscriptionLimitAmount": 17548000.0
     },
     {
       "code": "513850",
@@ -2341,12 +2341,12 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.23028209556708035,
       "nav": 1.6012,
       "navDate": "2026-12-09",
-      "navForPremium": 1.5606620770535005,
-      "navForReturn": 1.5609426413135812,
+      "navForPremium": 1.5556763898723658,
+      "navForReturn": 1.5564920881187674,
       "navForPremiumDate": "2026-12-10",
       "navForPremiumSource": "estimated",
-      "estimateNdxReturn": -2.5301191484946473,
-      "estimateFxReturn": 0.017977258767665205,
+      "estimateNdxReturn": -2.8414961869023148,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 8.73095178616039,
       "chinaCloseFutureChangePct": -0.4680455656124183,
       "chinaCloseFutureRawPct": -0.4680455656124183,
@@ -2356,27 +2356,27 @@ window.NASDAQ_ETF_FUNDS = {
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 8.406665418460957,
-      "prevChinaCloseFutureChangePct": -0.6162638573297574,
-      "prevChinaCloseFutureRawPct": -0.6162638573297574,
+      "prevChinaCloseFutureChangePct": -0.612821042484335,
+      "prevChinaCloseFutureRawPct": -0.612821042484335,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
       "chinaCloseRealPremium": 9.333565816258682,
-      "prevChinaCloseRealPremium": 9.015842733119106,
+      "prevChinaCloseRealPremium": 9.012066377197891,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 8.847
+          "value": 8.846
         },
         {
           "date": "2026-12-03",
-          "value": 9.466
+          "value": 9.465
         },
         {
           "date": "2026-12-04",
-          "value": 8.594
+          "value": 8.619
         },
         {
           "date": "2026-12-07",
-          "value": 8.086
+          "value": 8.061
         },
         {
           "date": "2026-12-08",
@@ -2384,7 +2384,7 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 9.016
+          "value": 9.012
         },
         {
           "date": "2026-12-10",
@@ -2406,32 +2406,32 @@ window.NASDAQ_ETF_FUNDS = {
       "etfComDealBalance": null,
       "etfComUnitNav": null,
       "etfComNavDate": null,
-      "marginBalanceYi": 1.61934162,
-      "marginDayNetBuyWan": -32.6787,
-      "margin5dNetBuyWan": 419.4778,
-      "margin10dNetBuyWan": 1755.3963,
-      "marginDataDate": "2026-12-09",
-      "avg10Premium": 9.0921,
-      "avg20Premium": 9.3742,
-      "avg30Premium": 9.193600000000002,
+      "marginBalanceYi": 1.62549904,
+      "marginDayNetBuyWan": 61.5742,
+      "margin5dNetBuyWan": 758.4582,
+      "margin10dNetBuyWan": 2159.6933,
+      "marginDataDate": "2026-12-10",
+      "avg10Premium": 9.0839,
+      "avg20Premium": 9.369150000000001,
+      "avg30Premium": 9.190266666666668,
       "avg7AmountWan": 14905.0783,
       "amountWan": 15611.4602,
       "operatingFee": 0.6,
       "return2025": null,
       "return2026": 3.0787448194197875,
       "navReturn2025": 17.382442859222614,
-      "navReturn2026": -3.2033584699503237,
-      "navReturn2026Fitted": -1.254206696911142,
-      "fxStrippedReturn2026Fitted": 3.354512083437622,
-      "trackingDiff2026Fitted": -0.6070022173175316,
+      "navReturn2026": -3.479344653431271,
+      "navReturn2026Fitted": -1.2542066969111532,
+      "fxStrippedReturn2026Fitted": 3.318918489302325,
+      "trackingDiff2026Fitted": -0.6514628605602146,
       "latestFittedNav": 1.592374662805611,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 22.615006426338336,
-      "fxStrippedReturn2026": 1.31438841092133,
-      "qqqReturn2025": 17.71907627696825,
-      "qqqReturn2026": 3.9615143007551534,
-      "trackingDiff2025": 4.895930149370087,
-      "trackingDiff2026": -2.6471258898338235,
+      "fxStrippedReturn2026": 0.9907297182474739,
+      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2026": 3.9703813498625395,
+      "trackingDiff2025": 4.895955149898645,
+      "trackingDiff2026": -2.9796516316150656,
       "maxDrawdown2026": -13.609467455621305,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -2440,13 +2440,13 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 1.955,
       "historyHighNav": 1.7934,
       "subscriptionLimitShares": 1000000.0,
-      "subscriptionLimitNav": 1.6023,
-      "subscriptionLimitDate": "20261210",
+      "subscriptionLimitNav": 1.6012,
+      "subscriptionLimitDate": "20261211",
       "subscriptionLimitNote": "净申购上限",
       "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513850",
       "exchangeShares": 1377892600.0,
       "scaleDate": "2026-12-10",
-      "subscriptionLimitAmount": 1602300.0
+      "subscriptionLimitAmount": 1601200.0
     },
     {
       "code": "513870",
@@ -2462,30 +2462,30 @@ window.NASDAQ_ETF_FUNDS = {
       "latestChangePct": 0.05063291139240089,
       "nav": 1.7088,
       "navDate": "2026-12-09",
-      "navForPremium": 1.7088,
-      "navForReturn": 1.7088,
-      "navForPremiumDate": "2026-12-09",
-      "navForPremiumSource": "official",
-      "estimateNdxReturn": null,
-      "estimateFxReturn": null,
+      "navForPremium": 1.6532611308341938,
+      "navForReturn": 1.6541279963430133,
+      "navForPremiumDate": "2026-12-10",
+      "navForPremiumSource": "estimated",
+      "estimateNdxReturn": -3.2485774709593906,
+      "estimateFxReturn": 0.05243367140568278,
       "latestPremium": 15.636704119850188,
-      "chinaCloseFutureChangePct": -0.8490101081488177,
-      "chinaCloseFutureRawPct": -0.8490101081488177,
+      "chinaCloseFutureChangePct": -0.8527297581297555,
+      "chinaCloseFutureRawPct": -0.8527297581297555,
       "futureBeta": null,
       "futureProxySymbol": null,
       "chinaCloseFutureDate": "2026-12-10",
       "chinaCloseFxChangePct": -0.044202040785745744,
       "prevDate": "2026-12-09",
       "prevPremium": 16.306460161356817,
-      "prevChinaCloseFutureChangePct": -1.0781267547635975,
-      "prevChinaCloseFutureRawPct": -1.0781267547635975,
+      "prevChinaCloseFutureChangePct": -1.0678321416538794,
+      "prevChinaCloseFutureRawPct": -1.0678321416538794,
       "prevChinaCloseFxChangePct": 0.032213115982204776,
-      "chinaCloseRealPremium": 16.66761506152634,
-      "prevChinaCloseRealPremium": 17.398173240950122,
+      "chinaCloseRealPremium": 16.671992012006996,
+      "prevChinaCloseRealPremium": 17.38595710539519,
       "realPremiumTrend": [
         {
           "date": "2026-12-02",
-          "value": 16.724
+          "value": 16.729
         },
         {
           "date": "2026-12-03",
@@ -2493,11 +2493,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-04",
-          "value": 16.46
+          "value": 16.565
         },
         {
           "date": "2026-12-07",
-          "value": 16.309
+          "value": 16.235
         },
         {
           "date": "2026-12-08",
@@ -2505,11 +2505,11 @@ window.NASDAQ_ETF_FUNDS = {
         },
         {
           "date": "2026-12-09",
-          "value": 17.398
+          "value": 17.386
         },
         {
           "date": "2026-12-10",
-          "value": 16.668
+          "value": 16.672
         }
       ],
       "sessionAnchorNav": 1.708958731084965,
@@ -2518,7 +2518,7 @@ window.NASDAQ_ETF_FUNDS = {
       "sessionAnchorUsCloseDate": "2026-12-09",
       "sessionAnchorIndexReturn": 0.6034252185640243,
       "sessionAnchorFxReturn": 0.03746665467732058,
-      "etfComServerTime": "2026-12-11 04:58:46",
+      "etfComServerTime": "2026-12-11 08:14:02",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF富国",
       "etfComPremiumRate": 15.63,
@@ -2527,32 +2527,32 @@ window.NASDAQ_ETF_FUNDS = {
       "etfComDealBalance": 60520264.0,
       "etfComUnitNav": 1.7088,
       "etfComNavDate": "2026-12-09",
-      "marginBalanceYi": 2.25550134,
-      "marginDayNetBuyWan": -225.0925,
-      "margin5dNetBuyWan": -386.3226,
-      "margin10dNetBuyWan": 2102.8323,
-      "marginDataDate": "2026-12-09",
-      "avg10Premium": 16.9094,
-      "avg20Premium": 16.365050000000004,
-      "avg30Premium": 15.700400000000002,
+      "marginBalanceYi": 2.22800019,
+      "marginDayNetBuyWan": -275.0116,
+      "margin5dNetBuyWan": -384.6818,
+      "margin10dNetBuyWan": 1903.8495,
+      "marginDataDate": "2026-12-10",
+      "avg10Premium": 16.9018,
+      "avg20Premium": 16.359350000000003,
+      "avg30Premium": 15.696166666666668,
       "avg7AmountWan": 6860.85492857143,
       "amountWan": 6052.0264,
       "operatingFee": 0.6,
       "return2025": 16.38044914134742,
       "return2026": 10.700280112044824,
       "navReturn2025": 17.414909166840676,
-      "navReturn2026": 1.2982393739996434,
-      "navReturn2026Fitted": 0.40313696457681125,
-      "fxStrippedReturn2026Fitted": 5.089208213346641,
-      "trackingDiff2026Fitted": 1.7807727941786977,
-      "latestFittedNav": 1.6937005174554465,
+      "navReturn2026": -1.9427354115233109,
+      "navReturn2026Fitted": 0.39937034029093876,
+      "fxStrippedReturn2026Fitted": 5.049076153822507,
+      "trackingDiff2026Fitted": 1.721040892450243,
+      "latestFittedNav": 1.6936369782703677,
       "latestFittedNavDate": "2026-12-10",
       "fxStrippedReturn2025": 22.6489199863245,
-      "fxStrippedReturn2026": 6.045147926109284,
+      "fxStrippedReturn2026": 2.598502563084515,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 6.772852085095216,
+      "qqqReturn2026": 3.328035261372264,
       "trackingDiff2025": 1.8763685950136777,
-      "trackingDiff2026": -0.7277041589859312,
+      "trackingDiff2026": -0.7295326982877492,
       "maxDrawdown2026": -13.931469792605943,
       "subscribeStatus": "暂停申购",
       "redeemStatus": "场内卖出",
@@ -2561,13 +2561,13 @@ window.NASDAQ_ETF_FUNDS = {
       "historyHighClose": 2.218,
       "historyHighNav": 1.987,
       "subscriptionLimitShares": 1000000.0,
-      "subscriptionLimitNav": 1.6981,
-      "subscriptionLimitDate": "20261210",
+      "subscriptionLimitNav": 1.7088,
+      "subscriptionLimitDate": "20261211",
       "subscriptionLimitNote": "累计可申购上限",
       "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513870",
       "exchangeShares": 1594671000.0,
       "scaleDate": "2026-12-10",
-      "subscriptionLimitAmount": 1698100.0
+      "subscriptionLimitAmount": 1708800.0
     }
   ]
 };
