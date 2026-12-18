@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:40:04.930336+08:00",
+  "generatedAt": "2026-12-18T19:30:47.755261+08:00",
   "latestDate": "2026-12-17",
   "groups": {
     "nasdaq100": {
@@ -14,9 +14,9 @@
         "NDX"
       ],
       "default_holding": "159660",
-      "fallbackFuturePrice": 27557.925,
-      "fallbackFutureChangePct": -0.3978422726615638,
-      "fallbackFutureTime": "2026-12-18 17:33:00",
+      "fallbackFuturePrice": 27533.53,
+      "fallbackFutureChangePct": -0.4860127222784505,
+      "fallbackFutureTime": "2026-12-18 19:26:19",
       "fallbackFutureSource": "新浪期货"
     },
     "sp500": {
@@ -32,9 +32,9 @@
         "SPTR500N"
       ],
       "default_holding": "513500",
-      "fallbackFuturePrice": 7247.967,
-      "fallbackFutureChangePct": -0.1760561925420956,
-      "fallbackFutureTime": "2026-12-18 17:33:00",
+      "fallbackFuturePrice": 7244.775,
+      "fallbackFutureChangePct": -0.22001859312055227,
+      "fallbackFutureTime": "2026-12-18 19:26:21",
       "fallbackFutureSource": "新浪期货"
     },
     "usa50": {
@@ -47,9 +47,9 @@
       "sina_future_symbol": "hf_ES",
       "etfcom_index_codes": [],
       "default_holding": "513850",
-      "fallbackFuturePrice": 7247.967,
-      "fallbackFutureChangePct": -0.1760561925420956,
-      "fallbackFutureTime": "2026-12-18 17:33:00",
+      "fallbackFuturePrice": 7244.775,
+      "fallbackFutureChangePct": -0.22001859312055227,
+      "fallbackFutureTime": "2026-12-18 19:26:24",
       "fallbackFutureSource": "新浪期货"
     }
   },
@@ -99,7 +99,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 19.455
+          "value": 19.398
         },
         {
           "date": "2026-12-14",
@@ -124,7 +124,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF嘉实",
       "etfComPremiumRate": 16.56,
@@ -138,9 +138,9 @@
       "margin5dNetBuyWan": 568.5996,
       "margin10dNetBuyWan": 497.6999,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 18.7968,
-      "avg20Premium": 19.142199999999995,
-      "avg30Premium": 19.52626666666667,
+      "avg10Premium": 18.7911,
+      "avg20Premium": 19.139349999999997,
+      "avg30Premium": 19.52436666666667,
       "avg7AmountWan": 10753.207757142856,
       "amountWan": 14346.2942,
       "operatingFee": 0.6,
@@ -220,7 +220,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 38.687
+          "value": 38.621
         },
         {
           "date": "2026-12-14",
@@ -254,9 +254,9 @@
       "etfComDealBalance": null,
       "etfComUnitNav": null,
       "etfComNavDate": null,
-      "avg10Premium": 37.284099999999995,
-      "avg20Premium": 38.51105,
-      "avg30Premium": 38.91466666666667,
+      "avg10Premium": 37.277499999999996,
+      "avg20Premium": 38.50775,
+      "avg30Premium": 38.912466666666674,
       "avg7AmountWan": 54078.86027142857,
       "amountWan": 50895.4642,
       "operatingFee": 1.0,
@@ -336,7 +336,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 14.265
+          "value": 14.21
         },
         {
           "date": "2026-12-14",
@@ -361,7 +361,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克100ETF大成",
       "etfComPremiumRate": 12.5,
@@ -375,9 +375,9 @@
       "margin5dNetBuyWan": 932.9053,
       "margin10dNetBuyWan": 2606.4447,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 14.148599999999998,
-      "avg20Premium": 14.238949999999999,
-      "avg30Premium": 14.004933333333332,
+      "avg10Premium": 14.143099999999999,
+      "avg20Premium": 14.2362,
+      "avg30Premium": 14.003099999999998,
       "avg7AmountWan": 35261.28522857143,
       "amountWan": 28087.0162,
       "operatingFee": 1.0,
@@ -457,7 +457,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 9.626
+          "value": 9.573
         },
         {
           "date": "2026-12-14",
@@ -496,9 +496,9 @@
       "margin5dNetBuyWan": 241.215,
       "margin10dNetBuyWan": 314.8664,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 9.057199999999998,
-      "avg20Premium": 9.154599999999999,
-      "avg30Premium": 9.2106,
+      "avg10Premium": 9.0519,
+      "avg20Premium": 9.15195,
+      "avg30Premium": 9.208833333333333,
       "avg7AmountWan": 5522.406414285714,
       "amountWan": 5197.1948,
       "operatingFee": 0.65,
@@ -513,9 +513,9 @@
       "latestFittedNavDate": "2026-12-17",
       "fxStrippedReturn2025": 22.217965664657168,
       "fxStrippedReturn2026": 3.1177867182530905,
-      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2025": 17.719063776702647,
       "qqqReturn2026": 6.2818217014126265,
-      "trackingDiff2025": 4.498914388217479,
+      "trackingDiff2025": 4.498901887954521,
       "trackingDiff2026": -3.164034983159536,
       "maxDrawdown2026": -14.154048716260693,
       "subscribeStatus": "场内买入",
@@ -578,7 +578,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 11.313
+          "value": 11.26
         },
         {
           "date": "2026-12-14",
@@ -603,7 +603,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 1.1695157439080006,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:58",
+      "etfComServerTime": "2026-12-18 19:26:20",
       "etfComIndexCode": "SPX",
       "etfComName": "标普500ETF国泰",
       "etfComPremiumRate": 10.02,
@@ -617,9 +617,9 @@
       "margin5dNetBuyWan": 219.5444,
       "margin10dNetBuyWan": 262.479,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 10.5562,
-      "avg20Premium": 9.75655,
-      "avg30Premium": 9.439300000000001,
+      "avg10Premium": 10.5509,
+      "avg20Premium": 9.7539,
+      "avg30Premium": 9.437533333333334,
       "avg7AmountWan": 1792.5368142857144,
       "amountWan": 1703.8014,
       "operatingFee": 0.65,
@@ -634,9 +634,9 @@
       "latestFittedNavDate": "2026-12-17",
       "fxStrippedReturn2025": 18.813315672441732,
       "fxStrippedReturn2026": 4.446774987459423,
-      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2025": 17.719063776702647,
       "qqqReturn2026": 6.2818217014126265,
-      "trackingDiff2025": 1.0942643960020426,
+      "trackingDiff2025": 1.0942518957390845,
       "trackingDiff2026": -1.8350467139532034,
       "maxDrawdown2026": -10.384818133895624,
       "subscribeStatus": "暂停申购",
@@ -699,7 +699,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 15.088
+          "value": 15.033
         },
         {
           "date": "2026-12-14",
@@ -724,7 +724,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克ETF华安",
       "etfComPremiumRate": 13.47,
@@ -738,9 +738,9 @@
       "margin5dNetBuyWan": 1307.764,
       "margin10dNetBuyWan": 4481.1304,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 15.1912,
-      "avg20Premium": 15.325499999999996,
-      "avg30Premium": 14.936100000000001,
+      "avg10Premium": 15.1857,
+      "avg20Premium": 15.322749999999996,
+      "avg30Premium": 14.934266666666668,
       "avg7AmountWan": 29890.076914285713,
       "amountWan": 21984.3549,
       "operatingFee": 0.8,
@@ -820,7 +820,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 10.529
+          "value": 10.476
         },
         {
           "date": "2026-12-14",
@@ -845,7 +845,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 1.1695157439080006,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:58",
+      "etfComServerTime": "2026-12-18 19:26:20",
       "etfComIndexCode": "SPX",
       "etfComName": "标普500ETF华夏",
       "etfComPremiumRate": 8.31,
@@ -859,9 +859,9 @@
       "margin5dNetBuyWan": 812.6455,
       "margin10dNetBuyWan": 1371.2287,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 9.789100000000001,
-      "avg20Premium": 8.857750000000001,
-      "avg30Premium": 8.627933333333333,
+      "avg10Premium": 9.783800000000001,
+      "avg20Premium": 8.855100000000002,
+      "avg30Premium": 8.626166666666666,
       "avg7AmountWan": 9792.734628571428,
       "amountWan": 8178.7417,
       "operatingFee": 0.85,
@@ -876,9 +876,9 @@
       "latestFittedNavDate": "2026-12-17",
       "fxStrippedReturn2025": 16.544274678769398,
       "fxStrippedReturn2026": 5.27114907038857,
-      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2025": 17.719063776702647,
       "qqqReturn2026": 6.2818217014126265,
-      "trackingDiff2025": -1.1747765976702906,
+      "trackingDiff2025": -1.1747890979332487,
       "trackingDiff2026": -1.0106726310240566,
       "maxDrawdown2026": -10.922992900054618,
       "subscribeStatus": "场内买入",
@@ -941,7 +941,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 18.093
+          "value": 18.037
         },
         {
           "date": "2026-12-14",
@@ -966,7 +966,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克100ETF招商",
       "etfComPremiumRate": 15.68,
@@ -980,9 +980,9 @@
       "margin5dNetBuyWan": -3309.7276,
       "margin10dNetBuyWan": -2818.7849,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 17.3174,
-      "avg20Premium": 17.301,
-      "avg30Premium": 16.907366666666668,
+      "avg10Premium": 17.3118,
+      "avg20Premium": 17.2982,
+      "avg30Premium": 16.9055,
       "avg7AmountWan": 9271.562485714287,
       "amountWan": 10655.356,
       "operatingFee": 0.65,
@@ -1062,7 +1062,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 16.186
+          "value": 16.13
         },
         {
           "date": "2026-12-14",
@@ -1087,7 +1087,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF汇添富",
       "etfComPremiumRate": 14.04,
@@ -1101,9 +1101,9 @@
       "margin5dNetBuyWan": -311.1537,
       "margin10dNetBuyWan": 429.6872,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 15.827700000000002,
-      "avg20Premium": 15.920849999999998,
-      "avg30Premium": 15.598833333333333,
+      "avg10Premium": 15.8221,
+      "avg20Premium": 15.91805,
+      "avg30Premium": 15.596966666666667,
       "avg7AmountWan": 10785.481242857142,
       "amountWan": 11478.1472,
       "operatingFee": 0.65,
@@ -1183,7 +1183,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 20.034
+          "value": 19.976
         },
         {
           "date": "2026-12-14",
@@ -1208,7 +1208,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF易方达",
       "etfComPremiumRate": 16.94,
@@ -1222,9 +1222,9 @@
       "margin5dNetBuyWan": -84.3869,
       "margin10dNetBuyWan": -231.0379,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 19.1318,
-      "avg20Premium": 19.03135,
-      "avg30Premium": 18.618633333333335,
+      "avg10Premium": 19.125999999999998,
+      "avg20Premium": 19.02845,
+      "avg30Premium": 18.6167,
       "avg7AmountWan": 4048.8012285714285,
       "amountWan": 2874.8605,
       "operatingFee": 0.6,
@@ -1304,7 +1304,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 17.359
+          "value": 17.303
         },
         {
           "date": "2026-12-14",
@@ -1329,7 +1329,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF广发",
       "etfComPremiumRate": 15.71,
@@ -1343,9 +1343,9 @@
       "margin5dNetBuyWan": -653.2347,
       "margin10dNetBuyWan": 2970.967,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 17.028100000000002,
-      "avg20Premium": 17.080599999999997,
-      "avg30Premium": 17.012999999999998,
+      "avg10Premium": 17.0225,
+      "avg20Premium": 17.077800000000003,
+      "avg30Premium": 17.011133333333333,
       "avg7AmountWan": 84202.77295714286,
       "amountWan": 88022.473,
       "operatingFee": 1.0,
@@ -1425,7 +1425,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 10.914
+          "value": 10.861
         },
         {
           "date": "2026-12-14",
@@ -1459,9 +1459,9 @@
       "etfComDealBalance": null,
       "etfComUnitNav": null,
       "etfComNavDate": null,
-      "avg10Premium": 9.9151,
-      "avg20Premium": 10.71655,
-      "avg30Premium": 11.074033333333334,
+      "avg10Premium": 9.9098,
+      "avg20Premium": 10.713899999999999,
+      "avg30Premium": 11.072266666666668,
       "avg7AmountWan": 10534.534771428573,
       "amountWan": 10780.6238,
       "operatingFee": 1.0,
@@ -1536,7 +1536,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 11.105
+          "value": 11.052
         },
         {
           "date": "2026-12-14",
@@ -1570,9 +1570,9 @@
       "etfComDealBalance": null,
       "etfComUnitNav": null,
       "etfComNavDate": null,
-      "avg10Premium": 9.6995,
-      "avg20Premium": 10.31235,
-      "avg30Premium": 10.103566666666666,
+      "avg10Premium": 9.6942,
+      "avg20Premium": 10.309700000000001,
+      "avg30Premium": 10.101799999999999,
       "avg7AmountWan": 1582.2264857142857,
       "amountWan": 2731.8993,
       "operatingFee": 0.6,
@@ -1646,7 +1646,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 19.252
+          "value": 19.195
         },
         {
           "date": "2026-12-14",
@@ -1671,7 +1671,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF国泰",
       "etfComPremiumRate": 17.11,
@@ -1680,14 +1680,14 @@
       "etfComDealBalance": 348546354.0,
       "etfComUnitNav": 1.7533,
       "etfComNavDate": "2026-12-16",
-      "marginBalanceYi": 14.59583915,
-      "marginDayNetBuyWan": 210.1993,
-      "margin5dNetBuyWan": -3349.6299,
-      "margin10dNetBuyWan": -9456.7981,
-      "marginDataDate": "2026-11-25",
-      "avg10Premium": 18.5473,
-      "avg20Premium": 18.75625,
-      "avg30Premium": 18.733533333333334,
+      "marginBalanceYi": 14.52079354,
+      "marginDayNetBuyWan": -256.5622,
+      "margin5dNetBuyWan": -255.2202,
+      "margin10dNetBuyWan": -760.7953,
+      "marginDataDate": "2026-12-17",
+      "avg10Premium": 18.5416,
+      "avg20Premium": 18.7534,
+      "avg30Premium": 18.73163333333333,
       "avg7AmountWan": 16896.597457142856,
       "amountWan": 10431.743,
       "operatingFee": 0.8,
@@ -1712,7 +1712,15 @@
       "historyStartDate": "2025-01-02",
       "historyHighPrice": 2.577,
       "historyHighClose": 2.4,
-      "historyHighNav": 2.087
+      "historyHighNav": 2.087,
+      "subscriptionLimitShares": 2500000.0,
+      "subscriptionLimitNav": 1.7533,
+      "subscriptionLimitDate": "20261218",
+      "subscriptionLimitNote": "累计可申购上限",
+      "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513100",
+      "exchangeShares": 9684610600.0,
+      "scaleDate": "2026-12-17",
+      "subscriptionLimitAmount": 4383250.0
     },
     {
       "code": "513110",
@@ -1759,7 +1767,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 14.197
+          "value": 14.142
         },
         {
           "date": "2026-12-14",
@@ -1784,7 +1792,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF华泰柏瑞",
       "etfComPremiumRate": 12.52,
@@ -1793,14 +1801,14 @@
       "etfComDealBalance": 230592198.0,
       "etfComUnitNav": 2.0137,
       "etfComNavDate": "2026-12-16",
-      "marginBalanceYi": 3.82817615,
-      "marginDayNetBuyWan": 1588.8895,
-      "margin5dNetBuyWan": 1042.0862,
-      "margin10dNetBuyWan": 315.7718,
-      "marginDataDate": "2026-11-25",
-      "avg10Premium": 14.2105,
-      "avg20Premium": 14.237800000000002,
-      "avg30Premium": 13.972066666666668,
+      "marginBalanceYi": 3.75391813,
+      "marginDayNetBuyWan": -1272.7137,
+      "margin5dNetBuyWan": -1509.2225,
+      "margin10dNetBuyWan": -585.4085,
+      "marginDataDate": "2026-12-17",
+      "avg10Premium": 14.205000000000002,
+      "avg20Premium": 14.235050000000001,
+      "avg30Premium": 13.970233333333335,
       "avg7AmountWan": 22981.099457142856,
       "amountWan": 19467.4179,
       "operatingFee": 1.0,
@@ -1825,7 +1833,15 @@
       "historyStartDate": "2025-01-02",
       "historyHighPrice": 2.675,
       "historyHighClose": 2.652,
-      "historyHighNav": 2.3965
+      "historyHighNav": 2.3965,
+      "subscriptionLimitShares": 2000000.0,
+      "subscriptionLimitNav": 2.0137,
+      "subscriptionLimitDate": "20261218",
+      "subscriptionLimitNote": "累计可申购上限",
+      "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513110",
+      "exchangeShares": 2318435000.0,
+      "scaleDate": "2026-12-17",
+      "subscriptionLimitAmount": 4027400.0
     },
     {
       "code": "513300",
@@ -1872,7 +1888,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 16.336
+          "value": 16.281
         },
         {
           "date": "2026-12-14",
@@ -1897,7 +1913,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克ETF华夏",
       "etfComPremiumRate": 16.23,
@@ -1906,14 +1922,14 @@
       "etfComDealBalance": 474810074.0,
       "etfComUnitNav": 2.1913,
       "etfComNavDate": "2026-12-16",
-      "marginBalanceYi": 20.4281218,
-      "marginDayNetBuyWan": 790.6334,
-      "margin5dNetBuyWan": 2989.9051,
-      "margin10dNetBuyWan": 3679.1759,
-      "marginDataDate": "2026-11-25",
-      "avg10Premium": 16.182499999999997,
-      "avg20Premium": 16.320100000000004,
-      "avg30Premium": 15.962600000000002,
+      "marginBalanceYi": 20.43580441,
+      "marginDayNetBuyWan": 695.0742,
+      "margin5dNetBuyWan": 1156.266,
+      "margin10dNetBuyWan": 873.9787,
+      "marginDataDate": "2026-12-17",
+      "avg10Premium": 16.177,
+      "avg20Premium": 16.317349999999998,
+      "avg30Premium": 15.960766666666668,
       "avg7AmountWan": 25736.158557142855,
       "amountWan": 32571.1885,
       "operatingFee": 0.8,
@@ -1938,7 +1954,15 @@
       "historyStartDate": "2025-01-02",
       "historyHighPrice": 2.917,
       "historyHighClose": 2.896,
-      "historyHighNav": 2.5835
+      "historyHighNav": 2.5835,
+      "subscriptionLimitShares": 750000.0,
+      "subscriptionLimitNav": 2.1913,
+      "subscriptionLimitDate": "20261218",
+      "subscriptionLimitNote": "净申购上限",
+      "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513300",
+      "exchangeShares": 5556671000.0,
+      "scaleDate": "2026-12-17",
+      "subscriptionLimitAmount": 1643475.0
     },
     {
       "code": "513390",
@@ -1985,7 +2009,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 16.0
+          "value": 15.944
         },
         {
           "date": "2026-12-14",
@@ -2010,7 +2034,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指100ETF博时",
       "etfComPremiumRate": 14.22,
@@ -2019,14 +2043,14 @@
       "etfComDealBalance": 93789147.0,
       "etfComUnitNav": 1.9684,
       "etfComNavDate": "2026-12-16",
-      "marginBalanceYi": 4.09562363,
-      "marginDayNetBuyWan": 77.0617,
-      "margin5dNetBuyWan": -972.4645,
-      "margin10dNetBuyWan": -1693.4064,
-      "marginDataDate": "2026-11-25",
-      "avg10Premium": 15.776299999999997,
-      "avg20Premium": 15.874649999999999,
-      "avg30Premium": 15.558466666666666,
+      "marginBalanceYi": 4.01105104,
+      "marginDayNetBuyWan": -221.9055,
+      "margin5dNetBuyWan": -1852.8001,
+      "margin10dNetBuyWan": -2462.3941,
+      "marginDataDate": "2026-12-17",
+      "avg10Premium": 15.7707,
+      "avg20Premium": 15.871849999999998,
+      "avg30Premium": 15.5566,
       "avg7AmountWan": 8269.938414285714,
       "amountWan": 8739.3948,
       "operatingFee": 0.65,
@@ -2051,7 +2075,15 @@
       "historyStartDate": "2025-01-02",
       "historyHighPrice": 2.629,
       "historyHighClose": 2.59,
-      "historyHighNav": 2.3406
+      "historyHighNav": 2.3406,
+      "subscriptionLimitShares": 1000000.0,
+      "subscriptionLimitNav": 1.9684,
+      "subscriptionLimitDate": "20261218",
+      "subscriptionLimitNote": "累计可申购上限",
+      "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513390",
+      "exchangeShares": 2806379099.9999995,
+      "scaleDate": "2026-12-17",
+      "subscriptionLimitAmount": 1968400.0
     },
     {
       "code": "513500",
@@ -2098,7 +2130,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 13.541
+          "value": 13.486
         },
         {
           "date": "2026-12-14",
@@ -2123,7 +2155,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 1.1695157439080006,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:59",
+      "etfComServerTime": "2026-12-18 19:26:21",
       "etfComIndexCode": "SPTR500N",
       "etfComName": "标普500ETF博时",
       "etfComPremiumRate": 10.41,
@@ -2132,14 +2164,14 @@
       "etfComDealBalance": 175827648.0,
       "etfComUnitNav": 2.2119,
       "etfComNavDate": "2026-12-16",
-      "marginBalanceYi": 2.27726437,
-      "marginDayNetBuyWan": 573.2331,
-      "margin5dNetBuyWan": -1012.2178,
-      "margin10dNetBuyWan": -2162.3943,
-      "marginDataDate": "2026-11-25",
-      "avg10Premium": 11.687100000000001,
-      "avg20Premium": 10.665799999999999,
-      "avg30Premium": 10.408366666666668,
+      "marginBalanceYi": 2.43467,
+      "marginDayNetBuyWan": -130.7265,
+      "margin5dNetBuyWan": -386.2793,
+      "margin10dNetBuyWan": 1724.804,
+      "marginDataDate": "2026-12-17",
+      "avg10Premium": 11.6816,
+      "avg20Premium": 10.66305,
+      "avg30Premium": 10.406533333333334,
       "avg7AmountWan": 13974.527671428574,
       "amountWan": 13822.0473,
       "operatingFee": 0.85,
@@ -2154,9 +2186,9 @@
       "latestFittedNavDate": "2026-12-17",
       "fxStrippedReturn2025": 18.969351652931408,
       "fxStrippedReturn2026": 4.434609564406267,
-      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2025": 17.719063776702647,
       "qqqReturn2026": 6.2818217014126265,
-      "trackingDiff2025": 1.2503003764917198,
+      "trackingDiff2025": 1.2502878762287617,
       "trackingDiff2026": -1.8472121370063599,
       "maxDrawdown2026": -12.925445705024307,
       "subscribeStatus": "暂停申购",
@@ -2164,7 +2196,15 @@
       "historyStartDate": "2025-01-02",
       "historyHighPrice": 2.778,
       "historyHighClose": 2.778,
-      "historyHighNav": 2.5023
+      "historyHighNav": 2.5023,
+      "subscriptionLimitShares": 1000000.0,
+      "subscriptionLimitNav": 2.2119,
+      "subscriptionLimitDate": "20261218",
+      "subscriptionLimitNote": "累计可申购上限",
+      "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513500",
+      "exchangeShares": 10684638600.000002,
+      "scaleDate": "2026-12-17",
+      "subscriptionLimitAmount": 2211900.0
     },
     {
       "code": "513650",
@@ -2211,7 +2251,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 10.359
+          "value": 10.306
         },
         {
           "date": "2026-12-14",
@@ -2236,7 +2276,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 1.1695157439080006,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:58",
+      "etfComServerTime": "2026-12-18 19:26:20",
       "etfComIndexCode": "SPX",
       "etfComName": "标普500ETF南方",
       "etfComPremiumRate": 8.15,
@@ -2245,14 +2285,14 @@
       "etfComDealBalance": 324862490.0,
       "etfComUnitNav": 1.6858,
       "etfComNavDate": "2026-12-16",
-      "marginBalanceYi": 2.13700925,
-      "marginDayNetBuyWan": 1376.3222,
-      "margin5dNetBuyWan": 4636.4675,
-      "margin10dNetBuyWan": 4601.9396,
-      "marginDataDate": "2026-11-25",
-      "avg10Premium": 9.5259,
-      "avg20Premium": 8.700999999999999,
-      "avg30Premium": 8.524566666666667,
+      "marginBalanceYi": 2.85422676,
+      "marginDayNetBuyWan": 1085.2331,
+      "margin5dNetBuyWan": 3141.125,
+      "margin10dNetBuyWan": 1488.7211,
+      "marginDataDate": "2026-12-17",
+      "avg10Premium": 9.520599999999998,
+      "avg20Premium": 8.69835,
+      "avg30Premium": 8.5228,
       "avg7AmountWan": 29463.988028571428,
       "amountWan": 18874.2861,
       "operatingFee": 0.65,
@@ -2267,9 +2307,9 @@
       "latestFittedNavDate": "2026-12-17",
       "fxStrippedReturn2025": 18.89003938170093,
       "fxStrippedReturn2026": 4.525105362859261,
-      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2025": 17.719063776702647,
       "qqqReturn2026": 6.2818217014126265,
-      "trackingDiff2025": 1.1709881052612392,
+      "trackingDiff2025": 1.1709756049982811,
       "trackingDiff2026": -1.7567163385533657,
       "maxDrawdown2026": -11.584699453551906,
       "subscribeStatus": "场内买入",
@@ -2277,7 +2317,15 @@
       "historyStartDate": "2025-01-02",
       "historyHighPrice": 2.071,
       "historyHighClose": 2.06,
-      "historyHighNav": 1.9068
+      "historyHighNav": 1.9068,
+      "subscriptionLimitShares": 10000000.0,
+      "subscriptionLimitNav": 1.6858,
+      "subscriptionLimitDate": "20261218",
+      "subscriptionLimitNote": "累计可申购上限",
+      "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513650",
+      "exchangeShares": 5511734000.0,
+      "scaleDate": "2026-12-17",
+      "subscriptionLimitAmount": 16858000.0
     },
     {
       "code": "513850",
@@ -2324,7 +2372,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 9.434
+          "value": 9.382
         },
         {
           "date": "2026-12-14",
@@ -2358,14 +2406,14 @@
       "etfComDealBalance": null,
       "etfComUnitNav": null,
       "etfComNavDate": null,
-      "marginBalanceYi": 1.44380199,
-      "marginDayNetBuyWan": 782.1508,
-      "margin5dNetBuyWan": 825.5787,
-      "margin10dNetBuyWan": 429.646,
-      "marginDataDate": "2026-11-25",
-      "avg10Premium": 9.035,
-      "avg20Premium": 9.206,
-      "avg30Premium": 9.258099999999997,
+      "marginBalanceYi": 1.63069843,
+      "marginDayNetBuyWan": 493.4512,
+      "margin5dNetBuyWan": 51.9939,
+      "margin10dNetBuyWan": 810.4521,
+      "marginDataDate": "2026-12-17",
+      "avg10Premium": 9.0298,
+      "avg20Premium": 9.203399999999998,
+      "avg30Premium": 9.256366666666667,
       "avg7AmountWan": 10320.668728571429,
       "amountWan": 9196.376,
       "operatingFee": 0.6,
@@ -2380,9 +2428,9 @@
       "latestFittedNavDate": "2026-12-17",
       "fxStrippedReturn2025": 22.615006426338336,
       "fxStrippedReturn2026": 3.0986261312345498,
-      "qqqReturn2025": 17.71905127643969,
+      "qqqReturn2025": 17.719063776702647,
       "qqqReturn2026": 6.2818217014126265,
-      "trackingDiff2025": 4.895955149898645,
+      "trackingDiff2025": 4.895942649635687,
       "trackingDiff2026": -3.1831955701780767,
       "maxDrawdown2026": -13.609467455621305,
       "subscribeStatus": "场内买入",
@@ -2390,7 +2438,15 @@
       "historyStartDate": "2025-01-02",
       "historyHighPrice": 1.979,
       "historyHighClose": 1.955,
-      "historyHighNav": 1.7934
+      "historyHighNav": 1.7934,
+      "subscriptionLimitShares": 1000000.0,
+      "subscriptionLimitNav": 1.5423,
+      "subscriptionLimitDate": "20261218",
+      "subscriptionLimitNote": "净申购上限",
+      "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513850",
+      "exchangeShares": 1382892600.0,
+      "scaleDate": "2026-12-17",
+      "subscriptionLimitAmount": 1542300.0
     },
     {
       "code": "513870",
@@ -2437,7 +2493,7 @@
         },
         {
           "date": "2026-12-11",
-          "value": 17.393
+          "value": 17.337
         },
         {
           "date": "2026-12-14",
@@ -2462,7 +2518,7 @@
       "sessionAnchorUsCloseDate": "2026-12-16",
       "sessionAnchorIndexReturn": 2.0374430613920635,
       "sessionAnchorFxReturn": 0.1641301104148063,
-      "etfComServerTime": "2026-12-18 17:32:57",
+      "etfComServerTime": "2026-12-18 19:26:19",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF富国",
       "etfComPremiumRate": 14.75,
@@ -2471,14 +2527,14 @@
       "etfComDealBalance": 65623102.0,
       "etfComUnitNav": 1.6702,
       "etfComNavDate": "2026-12-16",
-      "marginBalanceYi": 2.04521811,
-      "marginDayNetBuyWan": 28.4934,
-      "margin5dNetBuyWan": -6.4507,
-      "margin10dNetBuyWan": 400.805,
-      "marginDataDate": "2026-11-25",
-      "avg10Premium": 16.614800000000002,
-      "avg20Premium": 16.582749999999997,
-      "avg30Premium": 16.203866666666666,
+      "marginBalanceYi": 2.22496628,
+      "marginDayNetBuyWan": 178.1429,
+      "margin5dNetBuyWan": -30.3391,
+      "margin10dNetBuyWan": -415.0209,
+      "marginDataDate": "2026-12-17",
+      "avg10Premium": 16.609199999999998,
+      "avg20Premium": 16.57995,
+      "avg30Premium": 16.201999999999998,
       "avg7AmountWan": 5459.715771428571,
       "amountWan": 6164.8,
       "operatingFee": 0.6,
@@ -2503,7 +2559,15 @@
       "historyStartDate": "2025-01-02",
       "historyHighPrice": 2.236,
       "historyHighClose": 2.218,
-      "historyHighNav": 1.987
+      "historyHighNav": 1.987,
+      "subscriptionLimitShares": 1000000.0,
+      "subscriptionLimitNav": 1.6702,
+      "subscriptionLimitDate": "20261218",
+      "subscriptionLimitNote": "累计可申购上限",
+      "subscriptionLimitSource": "https://www.sse.com.cn/assortment/fund/list/etfinfo/basic/index.shtml?FUNDID=513870",
+      "exchangeShares": 1594671000.0,
+      "scaleDate": "2026-12-17",
+      "subscriptionLimitAmount": 1670200.0
     }
   ]
 }
