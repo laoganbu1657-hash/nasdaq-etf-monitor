@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:24:31.004600+08:00",
+  "generatedAt": "2026-12-19T01:00:57.384309+08:00",
   "latestDate": "2026-12-18",
   "groups": {
     "nasdaq100": {
@@ -14,9 +14,9 @@
         "NDX"
       ],
       "default_holding": "159660",
-      "fallbackFuturePrice": 27952.7,
-      "fallbackFutureChangePct": 1.0289865548648303,
-      "fallbackFutureTime": "2026-12-19 00:14:59",
+      "fallbackFuturePrice": 28032.86,
+      "fallbackFutureChangePct": 1.3187075321671182,
+      "fallbackFutureTime": "2026-12-19 00:56:10",
       "fallbackFutureSource": "新浪期货"
     },
     "sp500": {
@@ -32,9 +32,9 @@
         "SPTR500N"
       ],
       "default_holding": "513500",
-      "fallbackFuturePrice": 7356.44,
-      "fallbackFutureChangePct": 1.3179079296215868,
-      "fallbackFutureTime": "2026-12-19 00:15:00",
+      "fallbackFuturePrice": 7375.405,
+      "fallbackFutureChangePct": 1.5791068415797138,
+      "fallbackFutureTime": "2026-12-19 00:56:11",
       "fallbackFutureSource": "新浪期货"
     },
     "usa50": {
@@ -47,9 +47,9 @@
       "sina_future_symbol": "hf_ES",
       "etfcom_index_codes": [],
       "default_holding": "513850",
-      "fallbackFuturePrice": 7356.885,
-      "fallbackFutureChangePct": 1.3240367730606328,
-      "fallbackFutureTime": "2026-12-19 00:15:00",
+      "fallbackFuturePrice": 7375.177,
+      "fallbackFutureChangePct": 1.5759666701098407,
+      "fallbackFutureTime": "2026-12-19 00:56:11",
       "fallbackFutureSource": "新浪期货"
     }
   },
@@ -86,45 +86,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 16.64228115958437,
-      "prevChinaCloseRealPremium": 17.558829331892788,
+      "chinaCloseRealPremium": 16.807565558815796,
+      "prevChinaCloseRealPremium": 17.357446012808108,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 18.926
+          "value": 18.915
         },
         {
           "date": "2026-12-11",
-          "value": 19.511
+          "value": 19.399
         },
         {
           "date": "2026-12-14",
-          "value": 18.521
+          "value": 18.506
         },
         {
           "date": "2026-12-15",
-          "value": 18.303
+          "value": 18.019
         },
         {
           "date": "2026-12-16",
-          "value": 18.328
+          "value": 18.236
         },
         {
           "date": "2026-12-17",
-          "value": 17.559
+          "value": 17.357
         },
         {
           "date": "2026-12-18",
-          "value": 16.642
+          "value": 16.808
         }
       ],
-      "sessionAnchorNav": 1.7202208051774364,
+      "sessionAnchorNav": 1.7177866677911384,
       "sessionAnchorPublishedNav": 1.6472,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF嘉实",
       "etfComPremiumRate": 16.56,
@@ -138,9 +138,9 @@
       "margin5dNetBuyWan": 568.5996,
       "margin10dNetBuyWan": 497.6999,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 18.649499999999996,
-      "avg20Premium": 19.01895,
-      "avg30Premium": 19.428733333333337,
+      "avg10Premium": 18.576999999999998,
+      "avg20Premium": 18.977299999999996,
+      "avg30Premium": 19.403299999999998,
       "avg7AmountWan": 11910.061114285714,
       "amountWan": 15980.0373,
       "operatingFee": 0.6,
@@ -148,10 +148,10 @@
       "return2026": 11.574846967167506,
       "navReturn2025": 17.138431206872283,
       "navReturn2026": 3.3962490983409532,
-      "navReturn2026Fitted": 3.325962798668769,
-      "fxStrippedReturn2026Fitted": 7.688744696458882,
-      "trackingDiff2026Fitted": -2.33781079676576,
-      "latestFittedNav": 1.7189307171186536,
+      "navReturn2026Fitted": 3.179755062855727,
+      "fxStrippedReturn2026Fitted": 7.5042957004427535,
+      "trackingDiff2026Fitted": -2.8211723404991895,
+      "latestFittedNav": 1.716498405225668,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 22.36011745323254,
       "fxStrippedReturn2026": 7.741108703165289,
@@ -207,44 +207,44 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 33.68106588150266,
-      "prevChinaCloseRealPremium": 35.15476068164109,
+      "chinaCloseRealPremium": 33.87049457273865,
+      "prevChinaCloseRealPremium": 34.92323477711443,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 38.853
+          "value": 38.841
         },
         {
           "date": "2026-12-11",
-          "value": 38.752
+          "value": 38.622
         },
         {
           "date": "2026-12-14",
-          "value": 36.193
+          "value": 36.176
         },
         {
           "date": "2026-12-15",
-          "value": 36.037
+          "value": 35.71
         },
         {
           "date": "2026-12-16",
-          "value": 36.464
+          "value": 36.358
         },
         {
           "date": "2026-12-17",
-          "value": 35.155
+          "value": 34.923
         },
         {
           "date": "2026-12-18",
-          "value": 33.681
+          "value": 33.87
         }
       ],
-      "sessionAnchorNav": 2.006276184255492,
+      "sessionAnchorNav": 2.0034372743593685,
       "sessionAnchorPublishedNav": 1.9021,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 5.438914128608241,
-      "sessionAnchorFxReturn": 0.038770671478216556,
+      "sessionAnchorFxReturn": -0.10278563980335997,
       "etfComServerTime": null,
       "etfComIndexCode": null,
       "etfComName": null,
@@ -254,9 +254,9 @@
       "etfComDealBalance": null,
       "etfComUnitNav": null,
       "etfComNavDate": null,
-      "avg10Premium": 37.13329999999999,
-      "avg20Premium": 38.18415,
-      "avg30Premium": 38.77316666666666,
+      "avg10Premium": 37.0495,
+      "avg20Premium": 38.13635,
+      "avg30Premium": 38.74383333333333,
       "avg7AmountWan": 58402.2295,
       "amountWan": 66178.0538,
       "operatingFee": 1.0,
@@ -264,10 +264,10 @@
       "return2026": 14.676936243046645,
       "navReturn2025": 27.553363955687658,
       "navReturn2026": 6.148387438436687,
-      "navReturn2026Fitted": 6.168064796767925,
-      "fxStrippedReturn2026Fitted": 10.650850136221003,
-      "trackingDiff2026Fitted": 0.6242946429963592,
-      "latestFittedNav": 2.004771567557369,
+      "navReturn2026Fitted": 6.01783544541088,
+      "fxStrippedReturn2026Fitted": 10.461327653871688,
+      "trackingDiff2026Fitted": 0.13585961292974513,
+      "latestFittedNav": 2.001934786715694,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 33.23931722808664,
       "fxStrippedReturn2026": 10.608895868097946,
@@ -323,45 +323,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 12.57267593756084,
-      "prevChinaCloseRealPremium": 13.471392474397392,
+      "chinaCloseRealPremium": 12.732193626406119,
+      "prevChinaCloseRealPremium": 13.277011110041181,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 14.358
+          "value": 14.348
         },
         {
           "date": "2026-12-11",
-          "value": 14.319
+          "value": 14.211
         },
         {
           "date": "2026-12-14",
-          "value": 13.569
+          "value": 13.556
         },
         {
           "date": "2026-12-15",
-          "value": 13.578
+          "value": 13.305
         },
         {
           "date": "2026-12-16",
-          "value": 13.685
+          "value": 13.597
         },
         {
           "date": "2026-12-17",
-          "value": 13.471
+          "value": 13.277
         },
         {
           "date": "2026-12-18",
-          "value": 12.573
+          "value": 12.732
         }
       ],
-      "sessionAnchorNav": 1.522825696975526,
+      "sessionAnchorNav": 1.5206708765299952,
       "sessionAnchorPublishedNav": 1.4582,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克100ETF大成",
       "etfComPremiumRate": 12.5,
@@ -375,9 +375,9 @@
       "margin5dNetBuyWan": 932.9053,
       "margin10dNetBuyWan": 2606.4447,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 14.0238,
-      "avg20Premium": 14.164649999999998,
-      "avg30Premium": 14.035266666666667,
+      "avg10Premium": 13.9541,
+      "avg20Premium": 14.124649999999997,
+      "avg30Premium": 14.010733333333333,
       "avg7AmountWan": 36307.313799999996,
       "amountWan": 31127.5902,
       "operatingFee": 1.0,
@@ -385,10 +385,10 @@
       "return2026": 8.486383787207096,
       "navReturn2025": 16.49945132465902,
       "navReturn2026": 2.4355782816389615,
-      "navReturn2026Fitted": 2.3806530545384508,
-      "fxStrippedReturn2026Fitted": 6.703520683660846,
-      "trackingDiff2026Fitted": -3.3230348095637963,
-      "latestFittedNav": 1.5216836463496048,
+      "navReturn2026Fitted": 2.2357829457223755,
+      "fxStrippedReturn2026Fitted": 6.520759176718172,
+      "trackingDiff2026Fitted": -3.8047088642237714,
+      "latestFittedNav": 1.519530441922272,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 21.69265372990685,
       "fxStrippedReturn2026": 6.740069112340241,
@@ -426,12 +426,12 @@
       "latestChangePct": 0.8441558441558472,
       "nav": 1.4373,
       "navDate": "2026-12-17",
-      "navForPremium": 1.452136411984182,
-      "navForReturn": 1.4518549104653289,
+      "navForPremium": 1.4574761499226159,
+      "navForReturn": 1.4576282850391438,
       "navForPremiumDate": "2026-12-18",
       "navForPremiumSource": "estimated",
-      "estimateNdxReturn": 1.034041077590686,
-      "estimateFxReturn": -0.019385335739108278,
+      "estimateNdxReturn": 1.4055594127573956,
+      "estimateFxReturn": 0.01043825770568052,
       "latestPremium": 8.049815626521939,
       "chinaCloseFutureChangePct": 0.38561750911934034,
       "chinaCloseFutureRawPct": 0.38561750911934034,
@@ -444,44 +444,44 @@
       "prevChinaCloseFutureChangePct": 1.5238983111621085,
       "prevChinaCloseFutureRawPct": 1.5238983111621085,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 8.03544462279271,
-      "prevChinaCloseRealPremium": 9.67185601317806,
+      "chinaCloseRealPremium": 8.188532965910312,
+      "prevChinaCloseRealPremium": 9.483983417817687,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 9.325
+          "value": 9.315
         },
         {
           "date": "2026-12-11",
-          "value": 9.672
+          "value": 9.569
         },
         {
           "date": "2026-12-14",
-          "value": 9.363
+          "value": 9.35
         },
         {
           "date": "2026-12-15",
-          "value": 8.83
+          "value": 8.569
         },
         {
           "date": "2026-12-16",
-          "value": 9.727
+          "value": 9.642
         },
         {
           "date": "2026-12-17",
-          "value": 9.672
+          "value": 9.484
         },
         {
           "date": "2026-12-18",
-          "value": 8.035
+          "value": 8.189
         }
       ],
-      "sessionAnchorNav": 1.4334756922718903,
+      "sessionAnchorNav": 1.4314473033787865,
       "sessionAnchorPublishedNav": 1.3837,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 3.5589837191875473,
-      "sessionAnchorFxReturn": 0.038770671478216556,
+      "sessionAnchorFxReturn": -0.10278563980335997,
       "etfComServerTime": null,
       "etfComIndexCode": null,
       "etfComName": null,
@@ -496,27 +496,27 @@
       "margin5dNetBuyWan": 241.215,
       "margin10dNetBuyWan": 314.8664,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 9.094399999999998,
-      "avg20Premium": 9.0922,
-      "avg30Premium": 9.213700000000001,
+      "avg10Premium": 9.0278,
+      "avg20Premium": 9.05415,
+      "avg30Premium": 9.190266666666666,
       "avg7AmountWan": 5856.334985714285,
       "amountWan": 6669.1351,
       "operatingFee": 0.65,
       "return2025": null,
       "return2026": 2.2383146807110066,
       "navReturn2025": 17.002345708970303,
-      "navReturn2026": 0.3701977508004939,
-      "navReturn2026Fitted": -0.6228004589914238,
-      "fxStrippedReturn2026Fitted": 3.5732509057114115,
-      "trackingDiff2026Fitted": -3.685461624015307,
-      "latestFittedNav": 1.4374911913606887,
+      "navReturn2026": 0.7693249249321576,
+      "navReturn2026Fitted": -0.7634206375291774,
+      "fxStrippedReturn2026Fitted": 3.395850916533938,
+      "trackingDiff2026Fitted": -4.131840796644903,
+      "latestFittedNav": 1.4354571204781406,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 22.217965664657168,
-      "fxStrippedReturn2026": 4.608176957227483,
+      "fxStrippedReturn2026": 4.992837961909324,
       "qqqReturn2025": 17.719063776702647,
-      "qqqReturn2026": 7.2587125297267185,
+      "qqqReturn2026": 7.527691713178841,
       "trackingDiff2025": 4.498901887954521,
-      "trackingDiff2026": -2.650535572499235,
+      "trackingDiff2026": -2.534853751269517,
       "maxDrawdown2026": -14.154048716260693,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -565,45 +565,45 @@
       "prevChinaCloseFutureChangePct": 1.5238983111621085,
       "prevChinaCloseFutureRawPct": 1.5238983111621085,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 9.62391187188516,
-      "prevChinaCloseRealPremium": 11.726931832977705,
+      "chinaCloseRealPremium": 9.779251104237407,
+      "prevChinaCloseRealPremium": 11.535538804554912,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 10.295
+          "value": 10.285
         },
         {
           "date": "2026-12-11",
-          "value": 11.361
+          "value": 11.256
         },
         {
           "date": "2026-12-14",
-          "value": 11.301
+          "value": 11.287
         },
         {
           "date": "2026-12-15",
-          "value": 11.541
+          "value": 11.273
         },
         {
           "date": "2026-12-16",
-          "value": 12.343
+          "value": 12.255
         },
         {
           "date": "2026-12-17",
-          "value": 11.727
+          "value": 11.536
         },
         {
           "date": "2026-12-18",
-          "value": 9.624
+          "value": 9.779
         }
       ],
-      "sessionAnchorNav": 1.791123621241117,
+      "sessionAnchorNav": 1.7885891553418425,
       "sessionAnchorPublishedNav": 1.7351,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 3.190671698766412,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:55",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:08",
       "etfComIndexCode": "SPX",
       "etfComName": "标普500ETF国泰",
       "etfComPremiumRate": 10.02,
@@ -617,9 +617,9 @@
       "margin5dNetBuyWan": 219.5444,
       "margin10dNetBuyWan": 262.479,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 10.7108,
-      "avg20Premium": 9.805150000000001,
-      "avg30Premium": 9.524233333333333,
+      "avg10Premium": 10.6427,
+      "avg20Premium": 9.7663,
+      "avg30Premium": 9.500300000000001,
       "avg7AmountWan": 1833.171,
       "amountWan": 1322.6145,
       "operatingFee": 0.65,
@@ -627,10 +627,10 @@
       "return2026": 3.9598732840549156,
       "navReturn2025": 13.74298827129017,
       "navReturn2026": 0.392288724501233,
-      "navReturn2026Fitted": 0.6579788965375588,
-      "fxStrippedReturn2026Fitted": 4.908109224900792,
-      "trackingDiff2026Fitted": -2.3506033048259267,
-      "latestFittedNav": 1.796140975429816,
+      "navReturn2026Fitted": 0.515546396637645,
+      "fxStrippedReturn2026Fitted": 4.728422893938111,
+      "trackingDiff2026Fitted": -2.79926881924073,
+      "latestFittedNav": 1.7935994099016022,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 18.813315672441732,
       "fxStrippedReturn2026": 4.610917579210283,
@@ -686,45 +686,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 13.559123849257727,
-      "prevChinaCloseRealPremium": 14.498984938694036,
+      "chinaCloseRealPremium": 13.72003935413364,
+      "prevChinaCloseRealPremium": 14.302843264352605,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 15.391
+          "value": 15.381
         },
         {
           "date": "2026-12-11",
-          "value": 15.143
+          "value": 15.034
         },
         {
           "date": "2026-12-14",
-          "value": 14.806
+          "value": 14.792
         },
         {
           "date": "2026-12-15",
-          "value": 14.567
+          "value": 14.292
         },
         {
           "date": "2026-12-16",
-          "value": 14.721
+          "value": 14.632
         },
         {
           "date": "2026-12-17",
-          "value": 14.499
+          "value": 14.303
         },
         {
           "date": "2026-12-18",
-          "value": 13.559
+          "value": 13.72
         }
       ],
-      "sessionAnchorNav": 2.079772317622212,
+      "sessionAnchorNav": 2.0768294096315194,
       "sessionAnchorPublishedNav": 1.9915,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克ETF华安",
       "etfComPremiumRate": 13.47,
@@ -738,9 +738,9 @@
       "margin5dNetBuyWan": 1307.764,
       "margin10dNetBuyWan": 4481.1304,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 15.066199999999998,
-      "avg20Premium": 15.257100000000003,
-      "avg30Premium": 14.98066666666667,
+      "avg10Premium": 14.996100000000002,
+      "avg20Premium": 15.216849999999999,
+      "avg30Premium": 14.956,
       "avg7AmountWan": 29458.59327142857,
       "amountWan": 24933.1131,
       "operatingFee": 0.8,
@@ -748,10 +748,10 @@
       "return2026": 10.902255639097724,
       "navReturn2025": 16.278666743688987,
       "navReturn2026": 3.313627105171646,
-      "navReturn2026Fitted": 3.244700786783472,
-      "fxStrippedReturn2026Fitted": 7.6040515195030745,
-      "trackingDiff2026Fitted": -2.422503973721568,
-      "latestFittedNav": 2.078212582137165,
+      "navReturn2026Fitted": 3.0986080378957226,
+      "fxStrippedReturn2026Fitted": 7.419747585735603,
+      "trackingDiff2026Fitted": -2.90572045520634,
+      "latestFittedNav": 2.075271881194803,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 21.462027222611013,
       "fxStrippedReturn2026": 7.655014814605954,
@@ -807,45 +807,45 @@
       "prevChinaCloseFutureChangePct": 1.5238983111621085,
       "prevChinaCloseFutureRawPct": 1.5238983111621085,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 8.003027235947657,
-      "prevChinaCloseRealPremium": 9.676491392438646,
+      "chinaCloseRealPremium": 8.156069642992536,
+      "prevChinaCloseRealPremium": 9.488610856474722,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 10.979
+          "value": 10.969
         },
         {
           "date": "2026-12-11",
-          "value": 10.576
+          "value": 10.472
         },
         {
           "date": "2026-12-14",
-          "value": 10.728
+          "value": 10.715
         },
         {
           "date": "2026-12-15",
-          "value": 10.998
+          "value": 10.731
         },
         {
           "date": "2026-12-16",
-          "value": 11.076
+          "value": 10.99
         },
         {
           "date": "2026-12-17",
-          "value": 9.676
+          "value": 9.489
         },
         {
           "date": "2026-12-18",
-          "value": 8.003
+          "value": 8.156
         }
       ],
-      "sessionAnchorNav": 1.7598356392402026,
+      "sessionAnchorNav": 1.7573454462892037,
       "sessionAnchorPublishedNav": 1.7048,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 3.190671698766412,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:55",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:08",
       "etfComIndexCode": "SPX",
       "etfComName": "标普500ETF华夏",
       "etfComPremiumRate": 8.31,
@@ -859,9 +859,9 @@
       "margin5dNetBuyWan": 812.6455,
       "margin10dNetBuyWan": 1371.2287,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 9.8589,
-      "avg20Premium": 8.873,
-      "avg30Premium": 8.687999999999999,
+      "avg10Premium": 9.791500000000001,
+      "avg20Premium": 8.83435,
+      "avg30Premium": 8.6642,
       "avg7AmountWan": 9955.140957142856,
       "amountWan": 10446.3529,
       "operatingFee": 0.85,
@@ -869,10 +869,10 @@
       "return2026": 4.09612233752048,
       "navReturn2025": 11.570778012956207,
       "navReturn2026": 1.1957459039954044,
-      "navReturn2026Fitted": 1.4524488938380653,
-      "fxStrippedReturn2026Fitted": 5.736124511581409,
-      "trackingDiff2026Fitted": -1.52258801814531,
-      "latestFittedNav": 1.764765348508313,
+      "navReturn2026Fitted": 1.3088922073704046,
+      "fxStrippedReturn2026Fitted": 5.555019958233975,
+      "trackingDiff2026Fitted": -1.9726717549448658,
+      "latestFittedNav": 1.7622681799472084,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 16.544274678769398,
       "fxStrippedReturn2026": 5.448137188907043,
@@ -928,45 +928,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 15.76060776433894,
-      "prevChinaCloseRealPremium": 16.682695740709285,
+      "chinaCloseRealPremium": 15.92464281508368,
+      "prevChinaCloseRealPremium": 16.482813276061137,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 17.451
+          "value": 17.44
         },
         {
           "date": "2026-12-11",
-          "value": 18.149
+          "value": 18.038
         },
         {
           "date": "2026-12-14",
-          "value": 17.07
+          "value": 17.056
         },
         {
           "date": "2026-12-15",
-          "value": 17.063
+          "value": 16.782
         },
         {
           "date": "2026-12-16",
-          "value": 17.316
+          "value": 17.225
         },
         {
           "date": "2026-12-17",
-          "value": 16.683
+          "value": 16.483
         },
         {
           "date": "2026-12-18",
-          "value": 15.761
+          "value": 15.925
         }
       ],
-      "sessionAnchorNav": 1.9805696259750791,
+      "sessionAnchorNav": 1.9777670912317238,
       "sessionAnchorPublishedNav": 1.8965,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克100ETF招商",
       "etfComPremiumRate": 15.68,
@@ -980,9 +980,9 @@
       "margin5dNetBuyWan": -3309.7276,
       "margin10dNetBuyWan": -2818.7849,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 17.2756,
-      "avg20Premium": 17.26135,
-      "avg30Premium": 16.962933333333336,
+      "avg10Premium": 17.2039,
+      "avg20Premium": 17.2203,
+      "avg30Premium": 16.93776666666667,
       "avg7AmountWan": 10117.700071428571,
       "amountWan": 13599.7228,
       "operatingFee": 0.65,
@@ -990,10 +990,10 @@
       "return2026": 14.03683424589348,
       "navReturn2025": 17.41749124208716,
       "navReturn2026": 3.648259617901073,
-      "navReturn2026Fitted": 3.5898606666763477,
-      "fxStrippedReturn2026Fitted": 7.963785251262934,
-      "trackingDiff2026Fitted": -2.062770241961709,
-      "latestFittedNav": 1.9790842880368518,
+      "navReturn2026Fitted": 3.443279511552988,
+      "fxStrippedReturn2026Fitted": 7.778865166514737,
+      "trackingDiff2026Fitted": -2.5466028744272062,
+      "latestFittedNav": 1.9762838550682198,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 22.651617162880267,
       "fxStrippedReturn2026": 8.00370906844976,
@@ -1049,45 +1049,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 14.138289214778466,
-      "prevChinaCloseRealPremium": 15.304272130546813,
+      "chinaCloseRealPremium": 14.30002540833215,
+      "prevChinaCloseRealPremium": 15.106750964690917,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 15.885
+          "value": 15.874
         },
         {
           "date": "2026-12-11",
-          "value": 16.241
+          "value": 16.132
         },
         {
           "date": "2026-12-14",
-          "value": 15.36
+          "value": 15.346
         },
         {
           "date": "2026-12-15",
-          "value": 15.512
+          "value": 15.234
         },
         {
           "date": "2026-12-16",
-          "value": 15.71
+          "value": 15.62
         },
         {
           "date": "2026-12-17",
-          "value": 15.304
+          "value": 15.107
         },
         {
           "date": "2026-12-18",
-          "value": 14.138
+          "value": 14.3
         }
       ],
-      "sessionAnchorNav": 2.0008296052758525,
+      "sessionAnchorNav": 1.9979984023679724,
       "sessionAnchorPublishedNav": 1.9159,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF汇添富",
       "etfComPremiumRate": 14.04,
@@ -1101,9 +1101,9 @@
       "margin5dNetBuyWan": -311.1537,
       "margin10dNetBuyWan": 429.6872,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 15.7189,
-      "avg20Premium": 15.865949999999994,
-      "avg30Premium": 15.637499999999996,
+      "avg10Premium": 15.648100000000003,
+      "avg20Premium": 15.825399999999998,
+      "avg30Premium": 15.612599999999999,
       "avg7AmountWan": 11706.172900000001,
       "amountWan": 14919.0599,
       "operatingFee": 0.65,
@@ -1111,10 +1111,10 @@
       "return2026": 8.100426338228317,
       "navReturn2025": 17.240961666565724,
       "navReturn2026": 3.341942148760335,
-      "navReturn2026Fitted": 3.271129817481455,
-      "fxStrippedReturn2026Fitted": 7.631596475894686,
-      "trackingDiff2026Fitted": -2.394959017329956,
-      "latestFittedNav": 1.9993290732664406,
+      "navReturn2026Fitted": 3.124999671131956,
+      "fxStrippedReturn2026Fitted": 7.447245363198984,
+      "trackingDiff2026Fitted": -2.8782226777429587,
+      "latestFittedNav": 1.9964999936331147,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 22.46721841882826,
       "fxStrippedReturn2026": 7.6845196971894625,
@@ -1170,45 +1170,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 16.982409917100938,
-      "prevChinaCloseRealPremium": 18.004149618712173,
+      "chinaCloseRealPremium": 17.148176285450155,
+      "prevChinaCloseRealPremium": 17.802003446867552,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 19.271
+          "value": 19.261
         },
         {
           "date": "2026-12-11",
-          "value": 20.091
+          "value": 19.978
         },
         {
           "date": "2026-12-14",
-          "value": 18.736
+          "value": 18.721
         },
         {
           "date": "2026-12-15",
-          "value": 18.569
+          "value": 18.284
         },
         {
           "date": "2026-12-16",
-          "value": 18.529
+          "value": 18.437
         },
         {
           "date": "2026-12-17",
-          "value": 18.004
+          "value": 17.802
         },
         {
           "date": "2026-12-18",
-          "value": 16.982
+          "value": 17.148
         }
       ],
-      "sessionAnchorNav": 1.705809047581851,
+      "sessionAnchorNav": 1.7033953030415527,
       "sessionAnchorPublishedNav": 1.6334,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF易方达",
       "etfComPremiumRate": 16.94,
@@ -1222,9 +1222,9 @@
       "margin5dNetBuyWan": -84.3869,
       "margin10dNetBuyWan": -231.0379,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 19.000099999999996,
-      "avg20Premium": 18.96845,
-      "avg30Premium": 18.66416666666667,
+      "avg10Premium": 18.9275,
+      "avg20Premium": 18.926800000000004,
+      "avg30Premium": 18.638633333333335,
       "avg7AmountWan": 4208.958614285714,
       "amountWan": 4485.5691,
       "operatingFee": 0.6,
@@ -1232,10 +1232,10 @@
       "return2026": 13.55353075170842,
       "navReturn2025": 17.370557652588857,
       "navReturn2026": 3.495145631067964,
-      "navReturn2026Fitted": 3.4302043502186796,
-      "fxStrippedReturn2026Fitted": 7.797387689251445,
-      "trackingDiff2026Fitted": -2.2291678039731977,
-      "latestFittedNav": 1.7045297676916036,
+      "navReturn2026Fitted": 3.283849111098447,
+      "fxStrippedReturn2026Fitted": 7.612752609805695,
+      "trackingDiff2026Fitted": -2.712715431136248,
+      "latestFittedNav": 1.7021178333509024,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 22.602591412199267,
       "fxStrippedReturn2026": 7.84416101092138,
@@ -1291,45 +1291,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 15.742861110911988,
-      "prevChinaCloseRealPremium": 16.936848054443665,
+      "chinaCloseRealPremium": 15.906871014300883,
+      "prevChinaCloseRealPremium": 16.73653021597643,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 17.091
+          "value": 17.081
         },
         {
           "date": "2026-12-11",
-          "value": 17.415
+          "value": 17.304
         },
         {
           "date": "2026-12-14",
-          "value": 16.772
+          "value": 16.758
         },
         {
           "date": "2026-12-15",
-          "value": 16.89
+          "value": 16.609
         },
         {
           "date": "2026-12-16",
-          "value": 17.053
+          "value": 16.962
         },
         {
           "date": "2026-12-17",
-          "value": 16.937
+          "value": 16.737
         },
         {
           "date": "2026-12-18",
-          "value": 15.743
+          "value": 15.907
         }
       ],
-      "sessionAnchorNav": 1.3678487847336058,
+      "sessionAnchorNav": 1.3659132588664025,
       "sessionAnchorPublishedNav": 1.3098,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF广发",
       "etfComPremiumRate": 15.71,
@@ -1343,9 +1343,9 @@
       "margin5dNetBuyWan": -653.2347,
       "margin10dNetBuyWan": 2970.967,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 17.0181,
-      "avg20Premium": 17.01425,
-      "avg30Premium": 17.029533333333333,
+      "avg10Premium": 16.9466,
+      "avg20Premium": 16.97335,
+      "avg30Premium": 17.004399999999997,
       "avg7AmountWan": 92158.39922857142,
       "amountWan": 117716.2611,
       "operatingFee": 1.0,
@@ -1353,10 +1353,10 @@
       "return2026": 10.629370629370637,
       "navReturn2025": 16.41048034934498,
       "navReturn2026": 2.625853402355749,
-      "navReturn2026Fitted": 2.545049126395682,
-      "fxStrippedReturn2026Fitted": 6.874858130047201,
-      "trackingDiff2026Fitted": -3.1516973631774414,
-      "latestFittedNav": 1.366822959805728,
+      "navReturn2026Fitted": 2.3999463947538713,
+      "fxStrippedReturn2026Fitted": 6.691803156781262,
+      "trackingDiff2026Fitted": -3.633664884160681,
+      "latestFittedNav": 1.3648888854956742,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 21.599716690566375,
       "fxStrippedReturn2026": 6.938339868227694,
@@ -1394,12 +1394,12 @@
       "latestChangePct": 2.076960231846714,
       "nav": 5.9303,
       "navDate": "2026-12-17",
-      "navForPremium": 5.982073266117271,
-      "navForReturn": 5.980913621130475,
+      "navForPremium": 6.003610438096235,
+      "navForReturn": 6.004237110425409,
       "navForPremiumDate": "2026-12-18",
       "navForPremiumSource": "estimated",
-      "estimateNdxReturn": 0.8757931812192865,
-      "estimateFxReturn": -0.019385335739108278,
+      "estimateNdxReturn": 1.2389748424276092,
+      "estimateFxReturn": 0.01043825770568052,
       "latestPremium": 6.908588098409862,
       "chinaCloseFutureChangePct": 0.03424025268615038,
       "chinaCloseFutureRawPct": 0.030125156331295422,
@@ -1412,44 +1412,44 @@
       "prevChinaCloseFutureChangePct": 2.5471635109908872,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 6.650428810950393,
-      "prevChinaCloseRealPremium": 7.223253816775244,
+      "chinaCloseRealPremium": 6.801554559508727,
+      "prevChinaCloseRealPremium": 7.0395757820466365,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 10.889
+          "value": 10.879
         },
         {
           "date": "2026-12-11",
-          "value": 10.967
+          "value": 10.862
         },
         {
           "date": "2026-12-14",
-          "value": 8.885
+          "value": 8.872
         },
         {
           "date": "2026-12-15",
-          "value": 8.536
+          "value": 8.275
         },
         {
           "date": "2026-12-16",
-          "value": 8.284
+          "value": 8.2
         },
         {
           "date": "2026-12-17",
-          "value": 7.223
+          "value": 7.04
         },
         {
           "date": "2026-12-18",
-          "value": 6.65
+          "value": 6.802
         }
       ],
-      "sessionAnchorNav": 5.948871795346598,
+      "sessionAnchorNav": 5.940454055484502,
       "sessionAnchorPublishedNav": 5.6369,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 5.49644655326027,
-      "sessionAnchorFxReturn": 0.038770671478216556,
+      "sessionAnchorFxReturn": -0.10278563980335997,
       "etfComServerTime": null,
       "etfComIndexCode": null,
       "etfComName": null,
@@ -1459,27 +1459,27 @@
       "etfComDealBalance": null,
       "etfComUnitNav": null,
       "etfComNavDate": null,
-      "avg10Premium": 9.6764,
-      "avg20Premium": 10.452200000000001,
-      "avg30Premium": 10.961366666666663,
+      "avg10Premium": 9.6097,
+      "avg20Premium": 10.414349999999999,
+      "avg30Premium": 10.938300000000002,
       "avg7AmountWan": 11440.091757142858,
       "amountWan": 12395.9014,
       "operatingFee": 1.0,
       "return2025": null,
       "return2026": 3.6964344128230353,
       "navReturn2025": 18.859721082854808,
-      "navReturn2026": 3.1974881139221756,
-      "navReturn2026Fitted": 2.571864072976071,
-      "fxStrippedReturn2026Fitted": 6.902805297033399,
-      "trackingDiff2026Fitted": -3.123750196191244,
-      "latestFittedNav": 5.944654954213402,
+      "navReturn2026": 3.599922534774813,
+      "navReturn2026Fitted": 2.4267233977959712,
+      "fxStrippedReturn2026Fitted": 6.719702455934051,
+      "trackingDiff2026Fitted": -3.605765585007892,
+      "latestFittedNav": 5.936243181242664,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 24.158137362038733,
-      "fxStrippedReturn2026": 7.554845363213936,
+      "fxStrippedReturn2026": 7.942073519525383,
       "qqqReturn2025": 20.772551391310824,
-      "qqqReturn2026": 10.026555493224642,
+      "qqqReturn2026": 10.325468040941942,
       "trackingDiff2025": 3.3855859707279112,
-      "trackingDiff2026": -2.471710130010707,
+      "trackingDiff2026": -2.3833945214165597,
       "maxDrawdown2026": -21.576443358621578,
       "subscribeStatus": "暂停申购",
       "redeemStatus": "开放赎回",
@@ -1523,44 +1523,44 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 7.174313721122694,
-      "prevChinaCloseRealPremium": 8.218661902584955,
+      "chinaCloseRealPremium": 7.326181824869749,
+      "prevChinaCloseRealPremium": 8.033278691092471,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 9.681
+          "value": 9.671
         },
         {
           "date": "2026-12-11",
-          "value": 11.158
+          "value": 11.053
         },
         {
           "date": "2026-12-14",
-          "value": 9.49
+          "value": 9.477
         },
         {
           "date": "2026-12-15",
-          "value": 9.23
+          "value": 8.967
         },
         {
           "date": "2026-12-16",
-          "value": 9.224
+          "value": 9.14
         },
         {
           "date": "2026-12-17",
-          "value": 8.219
+          "value": 8.033
         },
         {
           "date": "2026-12-18",
-          "value": 7.174
+          "value": 7.326
         }
       ],
-      "sessionAnchorNav": 4.130952778630323,
+      "sessionAnchorNav": 4.125107420540692,
       "sessionAnchorPublishedNav": 3.9556,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
+      "sessionAnchorFxReturn": -0.10278563980335997,
       "etfComServerTime": null,
       "etfComIndexCode": null,
       "etfComName": null,
@@ -1570,9 +1570,9 @@
       "etfComDealBalance": null,
       "etfComUnitNav": null,
       "etfComNavDate": null,
-      "avg10Premium": 9.5505,
-      "avg20Premium": 10.1756,
-      "avg30Premium": 10.052766666666667,
+      "avg10Premium": 9.4832,
+      "avg20Premium": 10.13715,
+      "avg30Premium": 10.029033333333333,
       "avg7AmountWan": 1790.0621285714285,
       "amountWan": 2386.8643,
       "operatingFee": 0.6,
@@ -1580,10 +1580,10 @@
       "return2026": 8.484551250613048,
       "navReturn2025": 15.293123050462064,
       "navReturn2026": 4.217552909049527,
-      "navReturn2026Fitted": 4.373176319598726,
-      "fxStrippedReturn2026Fitted": 8.780175218309871,
-      "trackingDiff2026Fitted": -1.2463802749147712,
-      "latestFittedNav": 4.127854750263809,
+      "navReturn2026Fitted": 4.225486761466679,
+      "fxStrippedReturn2026Fitted": 8.593856822993517,
+      "trackingDiff2026Fitted": -1.7316112179484255,
+      "latestFittedNav": 4.122013775929245,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 20.432550894337776,
       "fxStrippedReturn2026": 8.596924885275659,
@@ -1633,45 +1633,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 17.236111320283708,
-      "prevChinaCloseRealPremium": 17.50503271342716,
+      "chinaCloseRealPremium": 17.402237188495164,
+      "prevChinaCloseRealPremium": 17.303741550258334,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 18.536
+          "value": 18.525
         },
         {
           "date": "2026-12-11",
-          "value": 19.309
+          "value": 19.196
         },
         {
           "date": "2026-12-14",
-          "value": 18.351
+          "value": 18.336
         },
         {
           "date": "2026-12-15",
-          "value": 18.517
+          "value": 18.232
         },
         {
           "date": "2026-12-16",
-          "value": 18.736
+          "value": 18.643
         },
         {
           "date": "2026-12-17",
-          "value": 17.505
+          "value": 17.304
         },
         {
           "date": "2026-12-18",
-          "value": 17.236
+          "value": 17.402
         }
       ],
-      "sessionAnchorNav": 1.8310142126472628,
+      "sessionAnchorNav": 1.8284233009826478,
       "sessionAnchorPublishedNav": 1.7533,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF国泰",
       "etfComPremiumRate": 17.11,
@@ -1685,9 +1685,9 @@
       "margin5dNetBuyWan": -255.2202,
       "margin10dNetBuyWan": -760.7953,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 18.5263,
-      "avg20Premium": 18.6993,
-      "avg30Premium": 18.7235,
+      "avg10Premium": 18.4536,
+      "avg20Premium": 18.65755,
+      "avg30Premium": 18.698,
       "avg7AmountWan": 19396.33264285714,
       "amountWan": 34854.6354,
       "operatingFee": 0.8,
@@ -1695,10 +1695,10 @@
       "return2026": 11.13989637305699,
       "navReturn2025": 16.985488126649063,
       "navReturn2026": 3.225260783760908,
-      "navReturn2026Fitted": 3.1655502975633576,
-      "fxStrippedReturn2026Fitted": 7.5215590210510275,
-      "trackingDiff2026Fitted": -2.504996472173615,
-      "latestFittedNav": 1.8296410345272864,
+      "navReturn2026Fitted": 3.0195695477657214,
+      "fxStrippedReturn2026Fitted": 7.33739638021591,
+      "trackingDiff2026Fitted": -2.9880716607260327,
+      "latestFittedNav": 1.8270520659296254,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 22.200356620967998,
       "fxStrippedReturn2026": 7.562935212842459,
@@ -1754,45 +1754,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 12.593337024740059,
-      "prevChinaCloseRealPremium": 13.423527505175192,
+      "chinaCloseRealPremium": 12.752883990750941,
+      "prevChinaCloseRealPremium": 13.229228135565174,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 14.527
+          "value": 14.516
         },
         {
           "date": "2026-12-11",
-          "value": 14.251
+          "value": 14.143
         },
         {
           "date": "2026-12-14",
-          "value": 13.583
+          "value": 13.569
         },
         {
           "date": "2026-12-15",
-          "value": 13.699
+          "value": 13.426
         },
         {
           "date": "2026-12-16",
-          "value": 13.553
+          "value": 13.465
         },
         {
           "date": "2026-12-17",
-          "value": 13.424
+          "value": 13.229
         },
         {
           "date": "2026-12-18",
-          "value": 12.593
+          "value": 12.753
         }
       ],
-      "sessionAnchorNav": 2.1029447990670804,
+      "sessionAnchorNav": 2.099969101679092,
       "sessionAnchorPublishedNav": 2.0137,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF华泰柏瑞",
       "etfComPremiumRate": 12.52,
@@ -1806,9 +1806,9 @@
       "margin5dNetBuyWan": -1509.2225,
       "margin10dNetBuyWan": -585.4085,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 14.0785,
-      "avg20Premium": 14.17595,
-      "avg30Premium": 14.0046,
+      "avg10Premium": 14.0087,
+      "avg20Premium": 14.135899999999998,
+      "avg30Premium": 13.979999999999997,
       "avg7AmountWan": 23875.55184285714,
       "amountWan": 23059.2198,
       "operatingFee": 1.0,
@@ -1816,10 +1816,10 @@
       "return2026": 9.842154131847725,
       "navReturn2025": 16.596206581352835,
       "navReturn2026": 3.0035768533489993,
-      "navReturn2026Fitted": 2.9627951034118416,
-      "fxStrippedReturn2026Fitted": 7.310242796672783,
-      "trackingDiff2026Fitted": -2.716312696551859,
-      "latestFittedNav": 2.1013676852655325,
+      "navReturn2026Fitted": 2.8171012551543084,
+      "fxStrippedReturn2026Fitted": 7.126442097705721,
+      "trackingDiff2026Fitted": -3.1990259432362222,
+      "latestFittedNav": 2.0983942195164444,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 21.79372205096337,
       "fxStrippedReturn2026": 7.331935803748446,
@@ -1875,45 +1875,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 16.324217241181692,
-      "prevChinaCloseRealPremium": 16.366348079033433,
+      "chinaCloseRealPremium": 16.489050937604933,
+      "prevChinaCloseRealPremium": 16.167007531504176,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 16.203
+          "value": 16.192
         },
         {
           "date": "2026-12-11",
-          "value": 16.391
+          "value": 16.282
         },
         {
           "date": "2026-12-14",
-          "value": 15.529
+          "value": 15.515
         },
         {
           "date": "2026-12-15",
-          "value": 15.937
+          "value": 15.659
         },
         {
           "date": "2026-12-16",
-          "value": 16.271
+          "value": 16.181
         },
         {
           "date": "2026-12-17",
-          "value": 16.366
+          "value": 16.167
         },
         {
           "date": "2026-12-18",
-          "value": 16.324
+          "value": 16.489
         }
       ],
-      "sessionAnchorNav": 2.2884283603341964,
+      "sessionAnchorNav": 2.2851902010170972,
       "sessionAnchorPublishedNav": 2.1913,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳斯达克ETF华夏",
       "etfComPremiumRate": 16.23,
@@ -1927,9 +1927,9 @@
       "margin5dNetBuyWan": 1156.266,
       "margin10dNetBuyWan": 873.9787,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 16.279899999999998,
-      "avg20Premium": 16.350450000000002,
-      "avg30Premium": 16.067766666666667,
+      "avg10Premium": 16.2091,
+      "avg20Premium": 16.309699999999996,
+      "avg30Premium": 16.042699999999996,
       "avg7AmountWan": 30289.955228571427,
       "amountWan": 47481.0074,
       "operatingFee": 0.8,
@@ -1937,10 +1937,10 @@
       "return2026": 13.384484228474003,
       "navReturn2025": 14.721658074259224,
       "navReturn2026": 3.8810712664548497,
-      "navReturn2026Fitted": 3.7999156705870396,
-      "fxStrippedReturn2026Fitted": 8.182709508784036,
-      "trackingDiff2026Fitted": -1.8438459844406063,
-      "latestFittedNav": 2.2867121422230325,
+      "navReturn2026Fitted": 3.653037284586902,
+      "fxStrippedReturn2026Fitted": 7.99741445114881,
+      "trackingDiff2026Fitted": -2.328053589793133,
+      "latestFittedNav": 2.2834764113794495,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 19.835611692675602,
       "fxStrippedReturn2026": 8.246303798461074,
@@ -1996,45 +1996,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 14.30712252357691,
-      "prevChinaCloseRealPremium": 15.206009046503755,
+      "chinaCloseRealPremium": 14.46909795723923,
+      "prevChinaCloseRealPremium": 15.008656209527294,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 15.867
+          "value": 15.856
         },
         {
           "date": "2026-12-11",
-          "value": 16.055
+          "value": 15.946
         },
         {
           "date": "2026-12-14",
-          "value": 15.361
+          "value": 15.347
         },
         {
           "date": "2026-12-15",
-          "value": 15.268
+          "value": 14.991
         },
         {
           "date": "2026-12-16",
-          "value": 15.524
+          "value": 15.434
         },
         {
           "date": "2026-12-17",
-          "value": 15.206
+          "value": 15.009
         },
         {
           "date": "2026-12-18",
-          "value": 14.307
+          "value": 14.469
         }
       ],
-      "sessionAnchorNav": 2.0556568688475325,
+      "sessionAnchorNav": 2.0527480845665833,
       "sessionAnchorPublishedNav": 1.9684,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指100ETF博时",
       "etfComPremiumRate": 14.22,
@@ -2048,9 +2048,9 @@
       "margin5dNetBuyWan": -1852.8001,
       "margin10dNetBuyWan": -2462.3941,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 15.675999999999998,
-      "avg20Premium": 15.825,
-      "avg30Premium": 15.602200000000002,
+      "avg10Premium": 15.6053,
+      "avg20Premium": 15.784300000000002,
+      "avg30Premium": 15.577233333333334,
       "avg7AmountWan": 8471.6062,
       "amountWan": 9378.9147,
       "operatingFee": 0.65,
@@ -2058,10 +2058,10 @@
       "return2026": 10.183012670107928,
       "navReturn2025": 17.12014134275619,
       "navReturn2026": 3.3489214059435835,
-      "navReturn2026Fitted": 3.289345746566963,
-      "fxStrippedReturn2026Fitted": 7.650581544928303,
-      "trackingDiff2026Fitted": -2.3759739482963393,
-      "latestFittedNav": 2.054115218861977,
+      "navReturn2026Fitted": 3.1431898244136613,
+      "fxStrippedReturn2026Fitted": 7.466197914656791,
+      "trackingDiff2026Fitted": -2.8592701262851516,
+      "latestFittedNav": 2.051208616038114,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 22.341012280844687,
       "fxStrippedReturn2026": 7.691792232831762,
@@ -2117,45 +2117,45 @@
       "prevChinaCloseFutureChangePct": 1.5238983111621085,
       "prevChinaCloseFutureRawPct": 1.5238983111621085,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 10.057975847291578,
-      "prevChinaCloseRealPremium": 12.094480550424414,
+      "chinaCloseRealPremium": 10.213930156807006,
+      "prevChinaCloseRealPremium": 11.902457895277152,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 11.187
+          "value": 11.177
         },
         {
           "date": "2026-12-11",
-          "value": 13.589
+          "value": 13.482
         },
         {
           "date": "2026-12-14",
-          "value": 12.706
+          "value": 12.692
         },
         {
           "date": "2026-12-15",
-          "value": 12.811
+          "value": 12.54
         },
         {
           "date": "2026-12-16",
-          "value": 13.196
+          "value": 13.108
         },
         {
           "date": "2026-12-17",
-          "value": 12.094
+          "value": 11.902
         },
         {
           "date": "2026-12-18",
-          "value": 10.058
+          "value": 10.214
         }
       ],
-      "sessionAnchorNav": 2.283306223859341,
+      "sessionAnchorNav": 2.280075312439635,
       "sessionAnchorPublishedNav": 2.2119,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 3.190671698766412,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:57",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:09",
       "etfComIndexCode": "SPTR500N",
       "etfComName": "标普500ETF博时",
       "etfComPremiumRate": 10.41,
@@ -2169,9 +2169,9 @@
       "margin5dNetBuyWan": -386.2793,
       "margin10dNetBuyWan": 1724.804,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 11.770499999999998,
-      "avg20Premium": 10.721349999999997,
-      "avg30Premium": 10.498166666666666,
+      "avg10Premium": 11.7017,
+      "avg20Premium": 10.681899999999999,
+      "avg30Premium": 10.473866666666668,
       "avg7AmountWan": 15506.040042857145,
       "amountWan": 17582.7648,
       "operatingFee": 0.85,
@@ -2179,10 +2179,10 @@
       "return2026": 2.1069692058346856,
       "navReturn2025": 13.892365456821022,
       "navReturn2026": 0.386813186813173,
-      "navReturn2026Fitted": 0.6462547729626511,
-      "fxStrippedReturn2026Fitted": 4.895890068008857,
-      "trackingDiff2026Fitted": -2.3628224617178617,
-      "latestFittedNav": 2.2897022960849003,
+      "navReturn2026Fitted": 0.5038388628676227,
+      "fxStrippedReturn2026Fitted": 4.716224665985669,
+      "trackingDiff2026Fitted": -2.8114670471931724,
+      "latestFittedNav": 2.2864623341302384,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 18.969351652931408,
       "fxStrippedReturn2026": 4.605211951526478,
@@ -2238,45 +2238,45 @@
       "prevChinaCloseFutureChangePct": 1.5238983111621085,
       "prevChinaCloseFutureRawPct": 1.5238983111621085,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 7.8444149647947325,
-      "prevChinaCloseRealPremium": 9.560983110599963,
+      "chinaCloseRealPremium": 7.997232615141736,
+      "prevChinaCloseRealPremium": 9.373300445279265,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 9.492
+          "value": 9.482
         },
         {
           "date": "2026-12-11",
-          "value": 10.406
+          "value": 10.302
         },
         {
           "date": "2026-12-14",
-          "value": 10.46
+          "value": 10.447
         },
         {
           "date": "2026-12-15",
-          "value": 10.753
+          "value": 10.486
         },
         {
           "date": "2026-12-16",
-          "value": 10.696
+          "value": 10.61
         },
         {
           "date": "2026-12-17",
-          "value": 9.561
+          "value": 9.373
         },
         {
           "date": "2026-12-18",
-          "value": 7.844
+          "value": 7.997
         }
       ],
-      "sessionAnchorNav": 1.7402318025982795,
+      "sessionAnchorNav": 1.7377693493604276,
       "sessionAnchorPublishedNav": 1.6858,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 3.190671698766412,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:55",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:08",
       "etfComIndexCode": "SPX",
       "etfComName": "标普500ETF南方",
       "etfComPremiumRate": 8.15,
@@ -2290,9 +2290,9 @@
       "margin5dNetBuyWan": 3141.125,
       "margin10dNetBuyWan": 1488.7211,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 9.577599999999999,
-      "avg20Premium": 8.702699999999998,
-      "avg30Premium": 8.581700000000001,
+      "avg10Premium": 9.5101,
+      "avg20Premium": 8.663999999999998,
+      "avg30Premium": 8.557866666666666,
       "avg7AmountWan": 31489.37225714286,
       "amountWan": 32486.249,
       "operatingFee": 0.65,
@@ -2300,10 +2300,10 @@
       "return2026": 2.9540481400437635,
       "navReturn2025": 13.816437816175009,
       "navReturn2026": 0.45024243823597043,
-      "navReturn2026Fitted": 0.7334678455730659,
-      "fxStrippedReturn2026Fitted": 4.986785580193298,
-      "trackingDiff2026Fitted": -2.2719269495334204,
-      "latestFittedNav": 1.745106596956708,
+      "navReturn2026Fitted": 0.5909285277155174,
+      "fxStrippedReturn2026Fitted": 4.8069644925781585,
+      "trackingDiff2026Fitted": -2.7207272206006827,
+      "latestFittedNav": 1.7426372458141437,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 18.89003938170093,
       "fxStrippedReturn2026": 4.671306591632862,
@@ -2341,12 +2341,12 @@
       "latestChangePct": 1.1085180863477317,
       "nav": 1.6015,
       "navDate": "2026-12-17",
-      "navForPremium": 1.6180335696082802,
-      "navForReturn": 1.6177199083684402,
+      "navForPremium": 1.6239833379399562,
+      "navForReturn": 1.6241528535058678,
       "navForPremiumDate": "2026-12-18",
       "navForPremiumSource": "estimated",
-      "estimateNdxReturn": 1.034041077590686,
-      "estimateFxReturn": -0.019385335739108278,
+      "estimateNdxReturn": 1.4055594127573956,
+      "estimateFxReturn": 0.01043825770568052,
       "latestPremium": 8.211052138620056,
       "chinaCloseFutureChangePct": 0.38561750911934034,
       "chinaCloseFutureRawPct": 0.38561750911934034,
@@ -2359,44 +2359,44 @@
       "prevChinaCloseFutureChangePct": 1.5238983111621085,
       "prevChinaCloseFutureRawPct": 1.5238983111621085,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 8.159795638870815,
-      "prevChinaCloseRealPremium": 9.498681308127432,
+      "chinaCloseRealPremium": 8.313060189816168,
+      "prevChinaCloseRealPremium": 9.311105368467754,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 9.367
+          "value": 9.357
         },
         {
           "date": "2026-12-11",
-          "value": 9.481
+          "value": 9.378
         },
         {
           "date": "2026-12-14",
-          "value": 9.1
+          "value": 9.087
         },
         {
           "date": "2026-12-15",
-          "value": 8.849
+          "value": 8.587
         },
         {
           "date": "2026-12-16",
-          "value": 9.693
+          "value": 9.608
         },
         {
           "date": "2026-12-17",
-          "value": 9.499
+          "value": 9.311
         },
         {
           "date": "2026-12-18",
-          "value": 8.16
+          "value": 8.313
         }
       ],
-      "sessionAnchorNav": 1.5977831819078645,
+      "sessionAnchorNav": 1.5955222955341068,
       "sessionAnchorPublishedNav": 1.5423,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 3.5589837191875473,
-      "sessionAnchorFxReturn": 0.038770671478216556,
+      "sessionAnchorFxReturn": -0.10278563980335997,
       "etfComServerTime": null,
       "etfComIndexCode": null,
       "etfComName": null,
@@ -2411,27 +2411,27 @@
       "margin5dNetBuyWan": 51.9939,
       "margin10dNetBuyWan": 810.4521,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 9.067599999999999,
-      "avg20Premium": 9.14695,
-      "avg30Premium": 9.267300000000002,
+      "avg10Premium": 9.0009,
+      "avg20Premium": 9.108749999999999,
+      "avg30Premium": 9.243733333333331,
       "avg7AmountWan": 10026.04442857143,
       "amountWan": 7681.1688,
       "operatingFee": 0.6,
       "return2025": null,
       "return2026": 2.6050917702782783,
       "navReturn2025": 17.382442859222614,
-      "navReturn2026": 0.3174940077167454,
-      "navReturn2026Fitted": -0.6412659976736013,
-      "fxStrippedReturn2026Fitted": 3.5540056876948833,
-      "trackingDiff2026Fitted": -3.704706842031835,
-      "latestFittedNav": 1.6022589445215158,
+      "navReturn2026": 0.7164116027451151,
+      "navReturn2026Fitted": -0.7818600472062842,
+      "fxStrippedReturn2026Fitted": 3.3766386616757904,
+      "trackingDiff2026Fitted": -4.151053051503051,
+      "latestFittedNav": 1.5999917248787514,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 22.615006426338336,
-      "fxStrippedReturn2026": 4.553247878612909,
+      "fxStrippedReturn2026": 4.937706900283678,
       "qqqReturn2025": 17.719063776702647,
-      "qqqReturn2026": 7.2587125297267185,
+      "qqqReturn2026": 7.527691713178841,
       "trackingDiff2025": 4.895942649635687,
-      "trackingDiff2026": -2.705464651113809,
+      "trackingDiff2026": -2.589984812895163,
       "maxDrawdown2026": -13.609467455621305,
       "subscribeStatus": "场内买入",
       "redeemStatus": "场内卖出",
@@ -2480,45 +2480,45 @@
       "prevChinaCloseFutureChangePct": 2.241037753819186,
       "prevChinaCloseFutureRawPct": 2.241037753819186,
       "prevChinaCloseFxChangePct": 0.05663104871762581,
-      "chinaCloseRealPremium": 14.863899221885092,
-      "prevChinaCloseRealPremium": 15.877417629089852,
+      "chinaCloseRealPremium": 15.026663619044767,
+      "prevChinaCloseRealPremium": 15.678914640401299,
       "realPremiumTrend": [
         {
           "date": "2026-12-10",
-          "value": 16.704
+          "value": 16.693
         },
         {
           "date": "2026-12-11",
-          "value": 17.448
+          "value": 17.338
         },
         {
           "date": "2026-12-14",
-          "value": 16.18
+          "value": 16.166
         },
         {
           "date": "2026-12-15",
-          "value": 16.142
+          "value": 15.863
         },
         {
           "date": "2026-12-16",
-          "value": 16.694
+          "value": 16.604
         },
         {
           "date": "2026-12-17",
-          "value": 15.877
+          "value": 15.679
         },
         {
           "date": "2026-12-18",
-          "value": 14.864
+          "value": 15.027
         }
       ],
-      "sessionAnchorNav": 1.744240401170079,
+      "sessionAnchorNav": 1.7417722757071146,
       "sessionAnchorPublishedNav": 1.6702,
       "sessionAnchorPublishedDate": "2026-12-16",
       "sessionAnchorUsCloseDate": "2026-12-17",
       "sessionAnchorIndexReturn": 4.3942684316104375,
-      "sessionAnchorFxReturn": 0.038770671478216556,
-      "etfComServerTime": "2026-12-19 00:14:53",
+      "sessionAnchorFxReturn": -0.10278563980335997,
+      "etfComServerTime": "2026-12-19 00:56:06",
       "etfComIndexCode": "NDX",
       "etfComName": "纳指ETF富国",
       "etfComPremiumRate": 14.75,
@@ -2532,9 +2532,9 @@
       "margin5dNetBuyWan": -30.3391,
       "margin10dNetBuyWan": -415.0209,
       "marginDataDate": "2026-12-17",
-      "avg10Premium": 16.532400000000003,
-      "avg20Premium": 16.542,
-      "avg30Premium": 16.2424,
+      "avg10Premium": 16.461299999999998,
+      "avg20Premium": 16.5011,
+      "avg30Premium": 16.217299999999998,
       "avg7AmountWan": 5830.354700000001,
       "amountWan": 6562.3102,
       "operatingFee": 0.6,
@@ -2542,10 +2542,10 @@
       "return2026": 12.15686274509804,
       "navReturn2025": 17.414909166840676,
       "navReturn2026": 3.3849072262730484,
-      "navReturn2026Fitted": 3.321613580951488,
-      "fxStrippedReturn2026Fitted": 7.684211839626975,
-      "trackingDiff2026Fitted": -2.342343653597667,
-      "latestFittedNav": 1.7429322994970708,
+      "navReturn2026Fitted": 3.1754119993445906,
+      "fxStrippedReturn2026Fitted": 7.499770607475997,
+      "trackingDiff2026Fitted": -2.8256974334659457,
+      "latestFittedNav": 1.7404660250169441,
       "latestFittedNavDate": "2026-12-18",
       "fxStrippedReturn2025": 22.6489199863245,
       "fxStrippedReturn2026": 7.729290229264918,
